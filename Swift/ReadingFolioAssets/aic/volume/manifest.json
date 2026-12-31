@@ -1,0 +1,234 @@
+{
+  "version": 1,
+  "unit": "metre",
+  "pageWidth": 0.21,
+  "pageHeight": 0.2823,
+  "stride": 32,
+  "byteCount": 7252304,
+  "sha256": "849cf8a2befa973137efb8a27bc476657dc75c0a34cfb34ec6d20ec7743819a8",
+  "sourceSceneSHA256": "e507e96ea3a2d30f7228b91f5ab60d0ff65889d9cddaacc16f13c6bab3c8bfab",
+  "materials": {
+    "paperFront": {
+      "color": [
+        0.95,
+        0.91,
+        0.83
+      ],
+      "roughness": 0.86,
+      "metalness": 0,
+      "texture": "paper-blank.png",
+      "normal": "paper-normal.png"
+    },
+    "paperBack": {
+      "color": [
+        0.95,
+        0.91,
+        0.83
+      ],
+      "roughness": 0.86,
+      "metalness": 0,
+      "texture": "paper-blank.png",
+      "normal": "paper-normal.png"
+    },
+    "paperEdge": {
+      "color": [
+        0.76,
+        0.68,
+        0.53
+      ],
+      "roughness": 0.88,
+      "metalness": 0
+    },
+    "cloth": {
+      "color": [
+        0.008,
+        0.032,
+        0.025
+      ],
+      "roughness": 0.87,
+      "metalness": 0
+    },
+    "brass": {
+      "color": [
+        0.46,
+        0.245,
+        0.073
+      ],
+      "roughness": 0.34,
+      "metalness": 0.83
+    },
+    "wood": {
+      "color": [
+        0.055,
+        0.013,
+        0.005
+      ],
+      "roughness": 0.32,
+      "metalness": 0,
+      "texture": "wood.png",
+      "normal": "wood-normal.png"
+    },
+    "seal": {
+      "color": [
+        0.57,
+        0.33,
+        0.12
+      ],
+      "roughness": 0.4,
+      "metalness": 0.72,
+      "texture": "seal.png",
+      "normal": "seal-normal.png"
+    }
+  },
+  "meshes": [
+    {
+      "name": "AIC single printed cardstock leaf",
+      "group": "paper",
+      "vertexOffset": 0,
+      "vertexCount": 53298,
+      "elements": [
+        {
+          "material": "paperFront",
+          "offset": 1705536,
+          "indexCount": 157920
+        },
+        {
+          "material": "paperBack",
+          "offset": 2337216,
+          "indexCount": 157920
+        },
+        {
+          "material": "paperEdge",
+          "offset": 2968896,
+          "indexCount": 3936
+        }
+      ]
+    },
+    {
+      "name": "Underlying album leaf 00",
+      "group": "support",
+      "vertexOffset": 2984640,
+      "vertexCount": 6370,
+      "elements": [
+        {
+          "material": "paperEdge",
+          "offset": 3188480,
+          "indexCount": 38208
+        }
+      ]
+    },
+    {
+      "name": "Underlying album leaf 01",
+      "group": "support",
+      "vertexOffset": 3341312,
+      "vertexCount": 6370,
+      "elements": [
+        {
+          "material": "paperEdge",
+          "offset": 3545152,
+          "indexCount": 38208
+        }
+      ]
+    },
+    {
+      "name": "Underlying album leaf 02",
+      "group": "support",
+      "vertexOffset": 3697984,
+      "vertexCount": 6370,
+      "elements": [
+        {
+          "material": "paperEdge",
+          "offset": 3901824,
+          "indexCount": 38208
+        }
+      ]
+    },
+    {
+      "name": "Underlying album leaf 03",
+      "group": "support",
+      "vertexOffset": 4054656,
+      "vertexCount": 6370,
+      "elements": [
+        {
+          "material": "paperEdge",
+          "offset": 4258496,
+          "indexCount": 38208
+        }
+      ]
+    },
+    {
+      "name": "Small album backing board",
+      "group": "support",
+      "vertexOffset": 4411328,
+      "vertexCount": 600,
+      "elements": [
+        {
+          "material": "cloth",
+          "offset": 4430528,
+          "indexCount": 900
+        }
+      ]
+    },
+    {
+      "name": "Scalloped solid brass head",
+      "group": "stamp",
+      "vertexOffset": 4434128,
+      "vertexCount": 1440,
+      "elements": [
+        {
+          "material": "brass",
+          "offset": 4480208,
+          "indexCount": 6708
+        }
+      ]
+    },
+    {
+      "name": "Raised brass bezel",
+      "group": "stamp",
+      "vertexOffset": 4507040,
+      "vertexCount": 960,
+      "elements": [
+        {
+          "material": "brass",
+          "offset": 4537760,
+          "indexCount": 3828
+        }
+      ]
+    },
+    {
+      "name": "Walnut handle and rounded knob",
+      "group": "stamp",
+      "vertexOffset": 4553072,
+      "vertexCount": 50411,
+      "elements": [
+        {
+          "material": "wood",
+          "offset": 6166224,
+          "indexCount": 268800
+        }
+      ]
+    },
+    {
+      "name": "Lion engraving — atlas-derived relief shading",
+      "group": "stamp",
+      "vertexOffset": 7241424,
+      "vertexCount": 250,
+      "elements": [
+        {
+          "material": "seal",
+          "offset": 7249424,
+          "indexCount": 720
+        }
+      ]
+    }
+  ],
+  "textures": {
+    "wood-normal.png": "af31a4e407bb9f694a202c81b4c22d14a2a883a670c9c26883e38f03eaea90c4",
+    "wood.png": "f639a97e07997b7a08a1298e98d0a40cebe8c92f4eb9a377765b307a5678a381",
+    "paper-blank.png": "39711565e49e07e2a111ee48f333b084a8c4725734a9f3180963fac7fe122393",
+    "seal.png": "6b9c94f52e67ecf96368f07bb02e0ee27163f92d2c4d85e8b9e9945908dbfd02",
+    "paper-normal.png": "0a49862e4cb3cc799e89309b78e04c675ff554a2a4a6bb76ed9b33fe7a8e2321",
+    "seal-normal.png": "dfb6ba8a8aceb263ee0daa37ea1d7cde2f58b595a5243fb39d952c2fbc44de6b",
+    "paper-stamped.png": "fbaa0298a09ce5ddb77baecd3e5576f64043b23c3c20465837cc3278d427ca37"
+  }
+}

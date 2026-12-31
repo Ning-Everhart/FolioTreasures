@@ -1,0 +1,310 @@
+{
+  "version": 5,
+  "sourceID": "wgd",
+  "unit": "metre",
+  "stride": 32,
+  "byteCount": 5439776,
+  "sha256": "b5041997ebc8098e9017e157b83560f9c6f59244d4a16f62c156ebe9f443a9a8",
+  "sourceSceneSHA256": "663972a29d7650e3ad8aebfe2c1d477366d2de27c0e30f91259bc569a8144888",
+  "materials": {
+    "edge": {
+      "color": [
+        0.7599999904632568,
+        0.6800000071525574,
+        0.5299999713897705
+      ],
+      "roughness": 0.8799999952316284,
+      "metalness": 0.0
+    },
+    "brass": {
+      "color": [
+        0.46000000834465027,
+        0.24500000476837158,
+        0.0729999989271164
+      ],
+      "roughness": 0.3400000035762787,
+      "metalness": 0.8299999833106995
+    },
+    "cloth": {
+      "color": [
+        0.013000000268220901,
+        0.02800000086426735,
+        0.012000000104308128
+      ],
+      "roughness": 0.8700000047683716,
+      "metalness": 0.0
+    },
+    "forest": {
+      "color": [
+        0.008999999612569809,
+        0.020999999716877937,
+        0.009999999776482582
+      ],
+      "roughness": 0.550000011920929,
+      "metalness": 0.18000000715255737
+    },
+    "leatherEdge": {
+      "color": [
+        0.012000000104308128,
+        0.024000000208616257,
+        0.008999999612569809
+      ],
+      "roughness": 0.5,
+      "metalness": 0.0
+    },
+    "silk": {
+      "color": [
+        0.006000000052154064,
+        0.02500000037252903,
+        0.017999999225139618
+      ],
+      "roughness": 0.699999988079071,
+      "metalness": 0.0
+    },
+    "acorn": {
+      "color": [
+        0.3199999928474426,
+        0.16500000655651093,
+        0.04800000041723251
+      ],
+      "roughness": 0.3400000035762787,
+      "metalness": 0.7400000095367432
+    },
+    "acornDark": {
+      "color": [
+        0.09000000357627869,
+        0.04500000178813934,
+        0.012000000104308128
+      ],
+      "roughness": 0.4399999976158142,
+      "metalness": 0.7799999713897705
+    },
+    "card": {
+      "color": [
+        0.95,
+        0.91,
+        0.83
+      ],
+      "roughness": 0.86,
+      "metalness": 0,
+      "texture": "card-color.png",
+      "normal": "card-normal.png"
+    },
+    "pocket": {
+      "color": [
+        0.95,
+        0.91,
+        0.83
+      ],
+      "roughness": 0.5,
+      "metalness": 0,
+      "texture": "pocket-color.png",
+      "normal": "pocket-normal.png",
+      "roughnessTexture": "pocket-roughness.png",
+      "metalnessTexture": "pocket-metallic.png"
+    },
+    "pocketRear": {
+      "color": [
+        0.95,
+        0.91,
+        0.83
+      ],
+      "roughness": 0.5,
+      "metalness": 0,
+      "texture": "pocketRear-color.png",
+      "normal": "pocketRear-normal.png",
+      "roughnessTexture": "pocketRear-roughness.png",
+      "metalnessTexture": "pocketRear-metallic.png"
+    },
+    "tag": {
+      "color": [
+        0.95,
+        0.91,
+        0.83
+      ],
+      "roughness": 0.5,
+      "metalness": 0,
+      "texture": "tag-color.png",
+      "normal": "tag-normal.png",
+      "roughnessTexture": "tag-roughness.png",
+      "metalnessTexture": "tag-metallic.png"
+    }
+  },
+  "meshes": [
+    {
+      "name": "WGD punched oak card and eyelet",
+      "group": "card",
+      "vertexOffset": 0,
+      "vertexCount": 18098,
+      "elements": [
+        {
+          "material": "card",
+          "offset": 579136,
+          "indexCount": 48438
+        },
+        {
+          "material": "edge",
+          "offset": 772888,
+          "indexCount": 49926
+        },
+        {
+          "material": "brass",
+          "offset": 972592,
+          "indexCount": 7680
+        }
+      ]
+    },
+    {
+      "name": "WGD overlapping oak leather pocket",
+      "group": "pocket",
+      "vertexOffset": 1003312,
+      "vertexCount": 18818,
+      "elements": [
+        {
+          "material": "pocket",
+          "offset": 1605488,
+          "indexCount": 55068
+        },
+        {
+          "material": "leatherEdge",
+          "offset": 1825760,
+          "indexCount": 57828
+        }
+      ]
+    },
+    {
+      "name": "WGD separate right overlapping leather lobe",
+      "group": "pocket",
+      "vertexOffset": 2057072,
+      "vertexCount": 4432,
+      "elements": [
+        {
+          "material": "pocketRear",
+          "offset": 2198896,
+          "indexCount": 12540
+        },
+        {
+          "material": "leatherEdge",
+          "offset": 2249056,
+          "indexCount": 14040
+        }
+      ]
+    },
+    {
+      "name": "WGD separately folded leather side -1",
+      "group": "pocket",
+      "vertexOffset": 2305216,
+      "vertexCount": 360,
+      "elements": [
+        {
+          "material": "leatherEdge",
+          "offset": 2316736,
+          "indexCount": 2148
+        }
+      ]
+    },
+    {
+      "name": "WGD separately folded leather side 1",
+      "group": "pocket",
+      "vertexOffset": 2325328,
+      "vertexCount": 360,
+      "elements": [
+        {
+          "material": "leatherEdge",
+          "offset": 2336848,
+          "indexCount": 2148
+        }
+      ]
+    },
+    {
+      "name": "WGD unlettered leaf tag eyelet and knot",
+      "group": "tag",
+      "vertexOffset": 2345440,
+      "vertexCount": 21730,
+      "elements": [
+        {
+          "material": "tag",
+          "offset": 3040800,
+          "indexCount": 55119
+        },
+        {
+          "material": "leatherEdge",
+          "offset": 3261276,
+          "indexCount": 56529
+        },
+        {
+          "material": "brass",
+          "offset": 3487392,
+          "indexCount": 7680
+        },
+        {
+          "material": "silk",
+          "offset": 3518112,
+          "indexCount": 7680
+        }
+      ]
+    },
+    {
+      "name": "WGD braided forest-green carrier loop",
+      "group": "carrier",
+      "vertexOffset": 3548832,
+      "vertexCount": 14928,
+      "elements": [
+        {
+          "material": "silk",
+          "offset": 4026528,
+          "indexCount": 89424
+        }
+      ]
+    },
+    {
+      "name": "WGD acorn oak twig and linked chain",
+      "group": "charm",
+      "vertexOffset": 4384224,
+      "vertexCount": 19120,
+      "elements": [
+        {
+          "material": "brass",
+          "offset": 4996064,
+          "indexCount": 99888
+        },
+        {
+          "material": "acornDark",
+          "offset": 5395616,
+          "indexCount": 5520
+        },
+        {
+          "material": "acorn",
+          "offset": 5417696,
+          "indexCount": 5520
+        }
+      ]
+    }
+  ],
+  "textures": {
+    "pocket-metallic.png": "983a4451151873ffc1e852e0303ad912eb18fce0b59c01e73d33b5d70ab3068b",
+    "pocket-normal.png": "e7f1113e57fcc8a7674894f0fe58d0adac36746de1b27a7c82f8d7d534368673",
+    "tag-roughness.png": "132c9c454591c3de72c6e22f61c5321b98f0d7ea351bcf9bccc77a43bcd9ad5c",
+    "card-color.png": "8e5d7d34a35ee4855bf26c8173d3ab97b62ec78f78ade2699d3b1a3cf6b3379d",
+    "pocket-roughness.png": "5fca3c9130741f4f45ebf9ce1ac73e920d3479c065f233c44c39ee82b9b0e97c",
+    "pocketRear-color.png": "b7e3ddade2014b05fd8b8dfc03359cda49a8ce5c3306b42127d1bf63c9bcaed6",
+    "pocketRear-metallic.png": "0d5deb1e87a2517e955ec0d8edb82f62ce25a1f8690671b3f90914c542107852",
+    "pocketRear-roughness.png": "ba2497f68600bc08074f69a7542486ea6ce1839bec4d9a5d87f680ce614dcb01",
+    "pocket-color.png": "03f49e793e6be4a227cf03f86f1ae1b3626651c8fc0cc78d0187eac55a38cc34",
+    "tag-metallic.png": "9893028684344f5015f037a740e46cc4a20a4b250499f5af12d5b8ddb735b9b5",
+    "pocketRear-normal.png": "6d4e4837166af094d38895a1f93b3c3f2913e77f7c2eddd92171ec1e71d0755e",
+    "tag-normal.png": "208baf2e8c04eae1cbc30055cd4c90d4e74bc2e6202ccdb04955a8c5abce3e5d",
+    "card-normal.png": "cefeab06d23a5b142a714ea9d44d9117391a0c6ad14237165d11f16c6557d2dd",
+    "tag-color.png": "33f777bcc5855844db2282ebd424a9aedfc1bedf016072a79ce4915b21873b62"
+  },
+  "joint": [
+    0.029748066663742065,
+    0.014025036008358001,
+    -0.01855573244392872
+  ],
+  "tasselJoint": [
+    0.029748066663742065,
+    0.014025036008358001,
+    -0.01855573244392872
+  ]
+}

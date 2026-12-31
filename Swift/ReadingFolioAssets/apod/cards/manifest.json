@@ -1,0 +1,283 @@
+{
+  "version": 7,
+  "sourceID": "apod",
+  "unit": "metre",
+  "stride": 32,
+  "byteCount": 4118592,
+  "sha256": "d1ea92a9cc93eb9b17e851a681394e011594915ea53a7b9bc05bb5417a04753d",
+  "sourceSceneSHA256": "c7cfe29b9829f4a768319e87a71da3ff91e07e16d02583ff07a9f731afbd3f3a",
+  "materials": {
+    "edge": {
+      "color": [
+        0.7599999904632568,
+        0.6800000071525574,
+        0.5299999713897705
+      ],
+      "roughness": 0.8799999952316284,
+      "metalness": 0.0
+    },
+    "brass": {
+      "color": [
+        0.46000000834465027,
+        0.24500000476837158,
+        0.0729999989271164
+      ],
+      "roughness": 0.3400000035762787,
+      "metalness": 0.8299999833106995
+    },
+    "silk": {
+      "color": [
+        0.11500000208616257,
+        0.03200000151991844,
+        0.06700000166893005
+      ],
+      "roughness": 0.6299999952316284,
+      "metalness": 0.0
+    },
+    "navyPaper": {
+      "color": [
+        0.027,
+        0.035,
+        0.065
+      ],
+      "roughness": 0.86,
+      "metalness": 0
+    },
+    "pocketEdge": {
+      "color": [
+        0.027,
+        0.035,
+        0.065
+      ],
+      "roughness": 0.86,
+      "metalness": 0
+    },
+    "cornerFoil": {
+      "color": [
+        0.6600000262260437,
+        0.4300000071525574,
+        0.18000000715255737
+      ],
+      "roughness": 0.47999998927116394,
+      "metalness": 0.5199999809265137
+    },
+    "card": {
+      "color": [
+        0.95,
+        0.91,
+        0.83
+      ],
+      "roughness": 0.86,
+      "metalness": 0,
+      "texture": "card-color.png",
+      "normal": "card-normal.png"
+    },
+    "pocket": {
+      "color": [
+        0.95,
+        0.91,
+        0.83
+      ],
+      "roughness": 0.86,
+      "metalness": 0,
+      "texture": "pocket-color.png",
+      "normal": "pocket-normal.png"
+    },
+    "tag": {
+      "color": [
+        0.95,
+        0.91,
+        0.83
+      ],
+      "roughness": 0.86,
+      "metalness": 0,
+      "texture": "tag-color.png",
+      "normal": "tag-normal.png"
+    },
+    "pearl-charm": {
+      "color": [
+        0.7300000190734863,
+        0.7799999713897705,
+        0.8199999928474426
+      ],
+      "roughness": 0.23000000417232513,
+      "metalness": 0.12999999523162842,
+      "texture": "pearl-charm-color.png",
+      "normal": "pearl-charm-normal.png"
+    }
+  },
+  "meshes": [
+    {
+      "name": "APOD punched galaxy card and paper eyelet",
+      "group": "card",
+      "vertexOffset": 0,
+      "vertexCount": 16438,
+      "elements": [
+        {
+          "material": "card",
+          "offset": 526016,
+          "indexCount": 43776
+        },
+        {
+          "material": "edge",
+          "offset": 701120,
+          "indexCount": 53208
+        }
+      ]
+    },
+    {
+      "name": "APOD side sleeve front and original four stars",
+      "group": "pocket",
+      "vertexOffset": 913952,
+      "vertexCount": 20899,
+      "elements": [
+        {
+          "material": "pocket",
+          "offset": 1582720,
+          "indexCount": 29184
+        },
+        {
+          "material": "pocketEdge",
+          "offset": 1699456,
+          "indexCount": 30864
+        },
+        {
+          "material": "brass",
+          "offset": 1822912,
+          "indexCount": 29880
+        },
+        {
+          "material": "cornerFoil",
+          "offset": 1942432,
+          "indexCount": 768
+        }
+      ]
+    },
+    {
+      "name": "APOD side sleeve backing",
+      "group": "pocket",
+      "vertexOffset": 1945504,
+      "vertexCount": 2178,
+      "elements": [
+        {
+          "material": "navyPaper",
+          "offset": 2015200,
+          "indexCount": 13056
+        }
+      ]
+    },
+    {
+      "name": "APOD folded paper seam 0",
+      "group": "pocket",
+      "vertexOffset": 2067424,
+      "vertexCount": 8,
+      "elements": [
+        {
+          "material": "navyPaper",
+          "offset": 2067680,
+          "indexCount": 36
+        }
+      ]
+    },
+    {
+      "name": "APOD folded paper seam 1",
+      "group": "pocket",
+      "vertexOffset": 2067824,
+      "vertexCount": 8,
+      "elements": [
+        {
+          "material": "navyPaper",
+          "offset": 2068080,
+          "indexCount": 36
+        }
+      ]
+    },
+    {
+      "name": "APOD folded paper seam 2",
+      "group": "pocket",
+      "vertexOffset": 2068224,
+      "vertexCount": 8,
+      "elements": [
+        {
+          "material": "navyPaper",
+          "offset": 2068480,
+          "indexCount": 36
+        }
+      ]
+    },
+    {
+      "name": "APOD ivory lunar tag and eyelet",
+      "group": "tag",
+      "vertexOffset": 2068624,
+      "vertexCount": 8032,
+      "elements": [
+        {
+          "material": "tag",
+          "offset": 2325648,
+          "indexCount": 18744
+        },
+        {
+          "material": "navyPaper",
+          "offset": 2400624,
+          "indexCount": 20088
+        },
+        {
+          "material": "brass",
+          "offset": 2480976,
+          "indexCount": 7680
+        }
+      ]
+    },
+    {
+      "name": "APOD card-owned plum braided cord",
+      "group": "carrier",
+      "vertexOffset": 2511696,
+      "vertexCount": 18432,
+      "elements": [
+        {
+          "material": "silk",
+          "offset": 3101520,
+          "indexCount": 110448
+        }
+      ]
+    },
+    {
+      "name": "APOD linked pearl crescent",
+      "group": "charm",
+      "vertexOffset": 3543312,
+      "vertexCount": 10308,
+      "elements": [
+        {
+          "material": "brass",
+          "offset": 3873168,
+          "indexCount": 42672
+        },
+        {
+          "material": "pearl-charm",
+          "offset": 4043856,
+          "indexCount": 18684
+        }
+      ]
+    }
+  ],
+  "textures": {
+    "pocket-normal.png": "ac200a179eba9877dcee84b5528835c68f349fef5ac188ba317bcbef9a062ea8",
+    "card-color.png": "7db57f1432ab70627b1418bb1b0c938b0cca6f1cd40784576df43d2c4aeebfb3",
+    "pearl-charm-color.png": "7e9a51f393e9da0bf75cf937a8c5060cd0935241785934b91aeb9f19c65a8dc2",
+    "pocket-color.png": "3a2aff01a63c7f818de13ede8ec0d8d58d10cd7138f50eb95bf61af959b7fb03",
+    "pearl-charm-normal.png": "a184a57674401acfd57555662bcf0a999ce33251585189dfb11beb0d471dd004",
+    "tag-normal.png": "cf9388a25a4fb15f8714458bf07712d8650c6489baea387f203922eff89cb100",
+    "card-normal.png": "ed883ec619b0e8b2ddcc6fea84473cb9b492c90ad89d2c867dcae303c08f6221",
+    "tag-color.png": "6abd0badaeada3906eab317b7a24b0820b658c1932a6efdb92f57278e67a78e6"
+  },
+  "joint": [
+    0.14950000000000002,
+    0.0084,
+    0.069
+  ],
+  "tasselJoint": [
+    0.14950000000000002,
+    0.0084,
+    0.069
+  ]
+}

@@ -1,0 +1,254 @@
+{
+  "version": 2,
+  "sourceID": "met",
+  "unit": "metre",
+  "stride": 32,
+  "byteCount": 12391144,
+  "sha256": "89e799ae6afefa62c8473ddfb55e47aff3b52f1653c52542f3f6c8d6d572379f",
+  "sourceSceneSHA256": "f219b56dcc5fe54ef9c7e8722256a08dba6ac6c94d278778bd5b4b05dcc97207",
+  "materials": {
+    "edge": {
+      "color": [
+        0.7599999904632568,
+        0.6800000071525574,
+        0.5299999713897705
+      ],
+      "roughness": 0.8799999952316284,
+      "metalness": 0.0
+    },
+    "brass": {
+      "color": [
+        0.46000000834465027,
+        0.24500000476837158,
+        0.0729999989271164
+      ],
+      "roughness": 0.3400000035762787,
+      "metalness": 0.8299999833106995
+    },
+    "bright": {
+      "color": [
+        0.46000000834465027,
+        0.24500000476837158,
+        0.0729999989271164
+      ],
+      "roughness": 0.28999999165534973,
+      "metalness": 0.8299999833106995
+    },
+    "patina": {
+      "color": [
+        0.07500000298023224,
+        0.03200000151991844,
+        0.008999999612569809
+      ],
+      "roughness": 0.4699999988079071,
+      "metalness": 0.7200000286102295
+    },
+    "warmPatina": {
+      "color": [
+        0.0949999988079071,
+        0.0430000014603138,
+        0.012000000104308128
+      ],
+      "roughness": 0.46000000834465027,
+      "metalness": 0.75
+    },
+    "cloth": {
+      "color": [
+        0.006000000052154064,
+        0.014999999664723873,
+        0.04500000178813934
+      ],
+      "roughness": 0.8700000047683716,
+      "metalness": 0.0
+    },
+    "paperFront": {
+      "color": [
+        0.95,
+        0.91,
+        0.83
+      ],
+      "roughness": 0.86,
+      "metalness": 0,
+      "texture": "paper-blank.png",
+      "normal": "paper-normal.png"
+    },
+    "paperBack": {
+      "color": [
+        0.95,
+        0.91,
+        0.83
+      ],
+      "roughness": 0.86,
+      "metalness": 0,
+      "texture": "paper-blank.png",
+      "normal": "paper-normal.png"
+    },
+    "paperEdge": {
+      "color": [
+        0.7599999904632568,
+        0.6800000071525574,
+        0.5299999713897705
+      ],
+      "roughness": 0.8799999952316284,
+      "metalness": 0.0
+    },
+    "enamel-face": {
+      "color": [
+        0.00800000037997961,
+        0.020999999716877937,
+        0.06499999761581421
+      ],
+      "roughness": 0.28999999165534973,
+      "metalness": 0.1599999964237213,
+      "texture": "enamel-face-color.png"
+    },
+    "enamel-grip": {
+      "color": [
+        0.00800000037997961,
+        0.020999999716877937,
+        0.06499999761581421
+      ],
+      "roughness": 0.28999999165534973,
+      "metalness": 0.1599999964237213,
+      "texture": "enamel-grip-color.png"
+    }
+  },
+  "meshes": [
+    {
+      "name": "Met original cotton paper",
+      "group": "paper",
+      "vertexOffset": 0,
+      "vertexCount": 53298,
+      "elements": [
+        {
+          "material": "paperFront",
+          "offset": 1705536,
+          "indexCount": 157920
+        },
+        {
+          "material": "paperBack",
+          "offset": 2337216,
+          "indexCount": 157920
+        },
+        {
+          "material": "paperEdge",
+          "offset": 2968896,
+          "indexCount": 3936
+        }
+      ]
+    },
+    {
+      "name": "Met underlying leaf 0",
+      "group": "support",
+      "vertexOffset": 2984640,
+      "vertexCount": 6370,
+      "elements": [
+        {
+          "material": "edge",
+          "offset": 3188480,
+          "indexCount": 38208
+        }
+      ]
+    },
+    {
+      "name": "Met underlying leaf 1",
+      "group": "support",
+      "vertexOffset": 3341312,
+      "vertexCount": 6370,
+      "elements": [
+        {
+          "material": "edge",
+          "offset": 3545152,
+          "indexCount": 38208
+        }
+      ]
+    },
+    {
+      "name": "Met underlying leaf 2",
+      "group": "support",
+      "vertexOffset": 3697984,
+      "vertexCount": 6370,
+      "elements": [
+        {
+          "material": "edge",
+          "offset": 3901824,
+          "indexCount": 38208
+        }
+      ]
+    },
+    {
+      "name": "Met underlying leaf 3",
+      "group": "support",
+      "vertexOffset": 4054656,
+      "vertexCount": 6370,
+      "elements": [
+        {
+          "material": "edge",
+          "offset": 4258496,
+          "indexCount": 38208
+        }
+      ]
+    },
+    {
+      "name": "Met linen backing",
+      "group": "support",
+      "vertexOffset": 4411328,
+      "vertexCount": 600,
+      "elements": [
+        {
+          "material": "cloth",
+          "offset": 4430528,
+          "indexCount": 900
+        }
+      ]
+    },
+    {
+      "name": "Met original 79-piece carved stamp",
+      "group": "stamp",
+      "vertexOffset": 4434128,
+      "vertexCount": 146752,
+      "elements": [
+        {
+          "material": "brass",
+          "offset": 9130192,
+          "indexCount": 187854
+        },
+        {
+          "material": "bright",
+          "offset": 9881608,
+          "indexCount": 417216
+        },
+        {
+          "material": "enamel-face",
+          "offset": 11550472,
+          "indexCount": 1368
+        },
+        {
+          "material": "enamel-grip",
+          "offset": 11555944,
+          "indexCount": 161280
+        },
+        {
+          "material": "patina",
+          "offset": 12201064,
+          "indexCount": 14688
+        },
+        {
+          "material": "warmPatina",
+          "offset": 12259816,
+          "indexCount": 32832
+        }
+      ]
+    }
+  ],
+  "textures": {
+    "enamel-grip-color.png": "24a9351563b64ae286cb8abc70d7f9d05b0edb4da01ad143e56f39d42cba1bc6",
+    "paper-color.png": "a759a2bc43ce6e55cb807d236b08cb0d5151124527cb0d079a6960a896575837",
+    "enamel-face-color.png": "50a921524386f9695178b3c20d4921f3d13149675887b611d752d993f652ea9f",
+    "paper-blank.png": "a759a2bc43ce6e55cb807d236b08cb0d5151124527cb0d079a6960a896575837",
+    "paper-normal.png": "3b7d34980c80033077f800337f7fc90a578fc5052440a6697940f8c3098dd14e",
+    "paper-stamped.png": "a759a2bc43ce6e55cb807d236b08cb0d5151124527cb0d079a6960a896575837"
+  },
+  "pageWidth": 0.21,
+  "pageHeight": 0.2823
+}

@@ -1,0 +1,241 @@
+{
+  "version": 7,
+  "sourceID": "apod",
+  "unit": "metre",
+  "stride": 32,
+  "byteCount": 4250088,
+  "sha256": "286a8e4ddb5109b274757ad5a059a19ef3c194275dbb72c3ff3841b3812cad1b",
+  "sourceSceneSHA256": "c7cfe29b9829f4a768319e87a71da3ff91e07e16d02583ff07a9f731afbd3f3a",
+  "materials": {
+    "edge": {
+      "color": [
+        0.7599999904632568,
+        0.6800000071525574,
+        0.5299999713897705
+      ],
+      "roughness": 0.8799999952316284,
+      "metalness": 0.0
+    },
+    "brass": {
+      "color": [
+        0.46000000834465027,
+        0.24500000476837158,
+        0.0729999989271164
+      ],
+      "roughness": 0.3400000035762787,
+      "metalness": 0.8299999833106995
+    },
+    "cloth": {
+      "color": [
+        0.006000000052154064,
+        0.014999999664723873,
+        0.035999998450279236
+      ],
+      "roughness": 0.8700000047683716,
+      "metalness": 0.0
+    },
+    "navyPaper": {
+      "color": [
+        0.027,
+        0.035,
+        0.065
+      ],
+      "roughness": 0.86,
+      "metalness": 0
+    },
+    "patina": {
+      "color": [
+        0.3199999928474426,
+        0.1899999976158142,
+        0.07500000298023224
+      ],
+      "roughness": 0.4699999988079071,
+      "metalness": 0.75
+    },
+    "paperFront": {
+      "color": [
+        0.95,
+        0.91,
+        0.83
+      ],
+      "roughness": 0.86,
+      "metalness": 0,
+      "texture": "paper-blank.png",
+      "normal": "paper-normal.png"
+    },
+    "paperBack": {
+      "color": [
+        0.95,
+        0.91,
+        0.83
+      ],
+      "roughness": 0.86,
+      "metalness": 0,
+      "texture": "paper-blank.png",
+      "normal": "paper-normal.png"
+    },
+    "paperEdge": {
+      "color": [
+        0.7599999904632568,
+        0.6800000071525574,
+        0.5299999713897705
+      ],
+      "roughness": 0.8799999952316284,
+      "metalness": 0.0
+    },
+    "enamel-grip": {
+      "color": [
+        0.00800000037997961,
+        0.020999999716877937,
+        0.06499999761581421
+      ],
+      "roughness": 0.28999999165534973,
+      "metalness": 0.1599999964237213,
+      "texture": "enamel-grip-color.png",
+      "normal": "enamel-grip-normal.png"
+    },
+    "pearl-inlay": {
+      "color": [
+        0.7300000190734863,
+        0.7799999713897705,
+        0.8199999928474426
+      ],
+      "roughness": 0.23000000417232513,
+      "metalness": 0.12999999523162842,
+      "texture": "pearl-inlay-color.png",
+      "normal": "pearl-inlay-normal.png"
+    }
+  },
+  "meshes": [
+    {
+      "name": "APOD approved curved cotton paper",
+      "group": "paper",
+      "vertexOffset": 0,
+      "vertexCount": 18414,
+      "elements": [
+        {
+          "material": "paperFront",
+          "offset": 589248,
+          "indexCount": 54096
+        },
+        {
+          "material": "paperBack",
+          "offset": 805632,
+          "indexCount": 54096
+        },
+        {
+          "material": "paperEdge",
+          "offset": 1022016,
+          "indexCount": 2280
+        }
+      ]
+    },
+    {
+      "name": "APOD underlying leaf 0",
+      "group": "support",
+      "vertexOffset": 1031136,
+      "vertexCount": 1300,
+      "elements": [
+        {
+          "material": "edge",
+          "offset": 1072736,
+          "indexCount": 7788
+        }
+      ]
+    },
+    {
+      "name": "APOD underlying leaf 1",
+      "group": "support",
+      "vertexOffset": 1103888,
+      "vertexCount": 1300,
+      "elements": [
+        {
+          "material": "edge",
+          "offset": 1145488,
+          "indexCount": 7788
+        }
+      ]
+    },
+    {
+      "name": "APOD underlying leaf 2",
+      "group": "support",
+      "vertexOffset": 1176640,
+      "vertexCount": 1300,
+      "elements": [
+        {
+          "material": "edge",
+          "offset": 1218240,
+          "indexCount": 7788
+        }
+      ]
+    },
+    {
+      "name": "APOD underlying leaf 3",
+      "group": "support",
+      "vertexOffset": 1249392,
+      "vertexCount": 1300,
+      "elements": [
+        {
+          "material": "edge",
+          "offset": 1290992,
+          "indexCount": 7788
+        }
+      ]
+    },
+    {
+      "name": "APOD navy shaped backing",
+      "group": "support",
+      "vertexOffset": 1322144,
+      "vertexCount": 1300,
+      "elements": [
+        {
+          "material": "cloth",
+          "offset": 1363744,
+          "indexCount": 7788
+        }
+      ]
+    },
+    {
+      "name": "APOD approved ten-piece lunar stamp",
+      "group": "stamp",
+      "vertexOffset": 1394896,
+      "vertexCount": 56734,
+      "elements": [
+        {
+          "material": "brass",
+          "offset": 3210384,
+          "indexCount": 52428
+        },
+        {
+          "material": "pearl-inlay",
+          "offset": 3420096,
+          "indexCount": 6480
+        },
+        {
+          "material": "enamel-grip",
+          "offset": 3446016,
+          "indexCount": 192000
+        },
+        {
+          "material": "patina",
+          "offset": 4214016,
+          "indexCount": 9018
+        }
+      ]
+    }
+  ],
+  "textures": {
+    "enamel-grip-color.png": "a43652d48c08448ab67b70a79ae3a3ae0078fdad940b6234f5c8780af158ad65",
+    "emblem-mask-color.png": "154ebf803b069925afeab475fcde02ccaa8ac0923be18ac5e3da29a2d1896c5a",
+    "pearl-inlay-normal.png": "c4aca2cdd079035773224e60ecc983475527e34c776eb82192d8f85fd1414ccd",
+    "paper-color.png": "97d306a2586a0f9b8bfffa9db5244e0a5355ae05e16ca9789dfa54a6e52de10f",
+    "enamel-grip-normal.png": "69528127c6a12dc0f3913bb5ba9e92b2668c4ef6157b868a791b2ac78d0a19dc",
+    "paper-blank.png": "97d306a2586a0f9b8bfffa9db5244e0a5355ae05e16ca9789dfa54a6e52de10f",
+    "paper-normal.png": "a3400ed383928cca20d019d52a4d8207c7ced8af04c8fcdb53ffaa21e91a5d2c",
+    "paper-stamped.png": "97d306a2586a0f9b8bfffa9db5244e0a5355ae05e16ca9789dfa54a6e52de10f",
+    "pearl-inlay-color.png": "6f4ef47921e0a273ddfd77a87dd9dd99504a955fdbeea71ec6f0a5ef67f9cec1",
+    "reading-paper.png": "2cb8e4c991245a1e65eca56e9ceacf8a200682ef0deb7a420e325c1d660c6101"
+  },
+  "pageWidth": 0.245,
+  "pageHeight": 0.26
+}

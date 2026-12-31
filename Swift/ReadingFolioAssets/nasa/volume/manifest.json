@@ -1,0 +1,231 @@
+{
+  "version": 3,
+  "sourceID": "nasa",
+  "unit": "metre",
+  "stride": 32,
+  "byteCount": 9507936,
+  "sha256": "0485f4b28487c7fc2cae267f5534279784742ce0f439d07e7cf4315db09ec511",
+  "sourceSceneSHA256": "64395d27da29f142054407698709b009c39d316c1c0c43d07b658d5528abaa4b",
+  "materials": {
+    "edge": {
+      "color": [
+        0.7599999904632568,
+        0.6800000071525574,
+        0.5299999713897705
+      ],
+      "roughness": 0.8799999952316284,
+      "metalness": 0.0
+    },
+    "brass": {
+      "color": [
+        0.46000000834465027,
+        0.24500000476837158,
+        0.0729999989271164
+      ],
+      "roughness": 0.3400000035762787,
+      "metalness": 0.8299999833106995
+    },
+    "cloth": {
+      "color": [
+        0.006000000052154064,
+        0.014999999664723873,
+        0.035999998450279236
+      ],
+      "roughness": 0.8700000047683716,
+      "metalness": 0.0
+    },
+    "navyPaper": {
+      "color": [
+        0.007000000216066837,
+        0.01600000075995922,
+        0.032999999821186066
+      ],
+      "roughness": 0.8700000047683716,
+      "metalness": 0.0
+    },
+    "leatherEdge": {
+      "color": [
+        0.007000000216066837,
+        0.01600000075995922,
+        0.032999999821186066
+      ],
+      "roughness": 0.5,
+      "metalness": 0.0
+    },
+    "paperFront": {
+      "color": [
+        0.95,
+        0.91,
+        0.83
+      ],
+      "roughness": 0.86,
+      "metalness": 0,
+      "texture": "paper-blank.png",
+      "normal": "paper-normal.png"
+    },
+    "paperBack": {
+      "color": [
+        0.95,
+        0.91,
+        0.83
+      ],
+      "roughness": 0.86,
+      "metalness": 0,
+      "texture": "paper-blank.png",
+      "normal": "paper-normal.png"
+    },
+    "paperEdge": {
+      "color": [
+        0.7599999904632568,
+        0.6800000071525574,
+        0.5299999713897705
+      ],
+      "roughness": 0.8799999952316284,
+      "metalness": 0.0
+    },
+    "enamel-face": {
+      "color": [
+        0.00800000037997961,
+        0.020999999716877937,
+        0.06499999761581421
+      ],
+      "roughness": 0.28999999165534973,
+      "metalness": 0.1599999964237213,
+      "texture": "enamel-face-color.png"
+    },
+    "enamel-grip": {
+      "color": [
+        0.00800000037997961,
+        0.020999999716877937,
+        0.06499999761581421
+      ],
+      "roughness": 0.28999999165534973,
+      "metalness": 0.1599999964237213,
+      "texture": "enamel-grip-color.png"
+    }
+  },
+  "meshes": [
+    {
+      "name": "NASA landscape cotton paper",
+      "group": "paper",
+      "vertexOffset": 0,
+      "vertexCount": 53298,
+      "elements": [
+        {
+          "material": "paperFront",
+          "offset": 1705536,
+          "indexCount": 157920
+        },
+        {
+          "material": "paperBack",
+          "offset": 2337216,
+          "indexCount": 157920
+        },
+        {
+          "material": "paperEdge",
+          "offset": 2968896,
+          "indexCount": 3936
+        }
+      ]
+    },
+    {
+      "name": "NASA underlying leaf 0",
+      "group": "support",
+      "vertexOffset": 2984640,
+      "vertexCount": 6370,
+      "elements": [
+        {
+          "material": "edge",
+          "offset": 3188480,
+          "indexCount": 38208
+        }
+      ]
+    },
+    {
+      "name": "NASA underlying leaf 1",
+      "group": "support",
+      "vertexOffset": 3341312,
+      "vertexCount": 6370,
+      "elements": [
+        {
+          "material": "edge",
+          "offset": 3545152,
+          "indexCount": 38208
+        }
+      ]
+    },
+    {
+      "name": "NASA underlying leaf 2",
+      "group": "support",
+      "vertexOffset": 3697984,
+      "vertexCount": 6370,
+      "elements": [
+        {
+          "material": "edge",
+          "offset": 3901824,
+          "indexCount": 38208
+        }
+      ]
+    },
+    {
+      "name": "NASA underlying leaf 3",
+      "group": "support",
+      "vertexOffset": 4054656,
+      "vertexCount": 6370,
+      "elements": [
+        {
+          "material": "edge",
+          "offset": 4258496,
+          "indexCount": 38208
+        }
+      ]
+    },
+    {
+      "name": "NASA linen backing",
+      "group": "support",
+      "vertexOffset": 4411328,
+      "vertexCount": 600,
+      "elements": [
+        {
+          "material": "cloth",
+          "offset": 4430528,
+          "indexCount": 900
+        }
+      ]
+    },
+    {
+      "name": "NASA original 16-piece compass stamp",
+      "group": "stamp",
+      "vertexOffset": 4434128,
+      "vertexCount": 94826,
+      "elements": [
+        {
+          "material": "brass",
+          "offset": 7468560,
+          "indexCount": 238176
+        },
+        {
+          "material": "enamel-grip",
+          "offset": 8421264,
+          "indexCount": 268800
+        },
+        {
+          "material": "enamel-face",
+          "offset": 9496464,
+          "indexCount": 2868
+        }
+      ]
+    }
+  ],
+  "textures": {
+    "enamel-grip-color.png": "20e30dfdbd379adc6cf5603c075b1eae547050e12866e6149534ab5511e309d5",
+    "stamped-color.png": "98aac93c76e7c4733475b763df21e402db21c294de3e6098a95bf40c3a92ac57",
+    "paper-color.png": "54592879356a79b2ef9777105efc32aa4cf8aacce3355cbe6df6e32b77af9422",
+    "enamel-face-color.png": "e1cbd51db9c0f105bb68183184e224edb070cd6f6b4687691ef0318949502cab",
+    "paper-blank.png": "54592879356a79b2ef9777105efc32aa4cf8aacce3355cbe6df6e32b77af9422",
+    "paper-normal.png": "0f09228f0f27d29a7ba055ab42c506faa6ca4d6bea4d25a01032c332b0b34fb3",
+    "paper-stamped.png": "98aac93c76e7c4733475b763df21e402db21c294de3e6098a95bf40c3a92ac57"
+  },
+  "pageWidth": 0.25,
+  "pageHeight": 0.21
+}

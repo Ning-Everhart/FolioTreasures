@@ -1,0 +1,393 @@
+{
+  "version": 6,
+  "sourceID": "hanzi",
+  "unit": "metre",
+  "stride": 32,
+  "byteCount": 7354064,
+  "sha256": "10dca89ad1c06e4fb699b42ec96a5609982801f5017ff283f2b62d2b66160391",
+  "sourceSceneSHA256": "4464c46a1631d37f0c053450212fbd41677f7f4f3dd4058fed9c4fde7656feae",
+  "materials": {
+    "edge": {
+      "color": [
+        0.7599999904632568,
+        0.6800000071525574,
+        0.5299999713897705
+      ],
+      "roughness": 0.8799999952316284,
+      "metalness": 0.0
+    },
+    "brass": {
+      "color": [
+        0.46000000834465027,
+        0.24500000476837158,
+        0.0729999989271164
+      ],
+      "roughness": 0.3400000035762787,
+      "metalness": 0.8299999833106995
+    },
+    "cloth": {
+      "color": [
+        0.017000000923871994,
+        0.02199999988079071,
+        0.014000000432133675
+      ],
+      "roughness": 0.8700000047683716,
+      "metalness": 0.0
+    },
+    "jade": {
+      "color": [
+        0.3199999928474426,
+        0.3799999952316284,
+        0.25
+      ],
+      "roughness": 0.28999999165534973,
+      "metalness": 0.0
+    },
+    "silk": {
+      "color": [
+        0.07400000095367432,
+        0.10499999672174454,
+        0.05999999865889549
+      ],
+      "roughness": 0.6700000166893005,
+      "metalness": 0.0
+    },
+    "lightSilk": {
+      "color": [
+        0.18000000715255737,
+        0.2199999988079071,
+        0.11999999731779099
+      ],
+      "roughness": 0.6800000071525574,
+      "metalness": 0.0
+    },
+    "card": {
+      "color": [
+        0.95,
+        0.91,
+        0.83
+      ],
+      "roughness": 0.86,
+      "metalness": 0,
+      "texture": "card-color.png",
+      "normal": "card-normal.png"
+    },
+    "tag": {
+      "color": [
+        0.95,
+        0.91,
+        0.83
+      ],
+      "roughness": 0.86,
+      "metalness": 0,
+      "texture": "tag-color.png",
+      "normal": "tag-normal.png"
+    },
+    "jade00": {
+      "color": [
+        0.3199999928474426,
+        0.3799999952316284,
+        0.25
+      ],
+      "roughness": 0.28999999165534973,
+      "metalness": 0.0,
+      "texture": "jade00-color.png",
+      "normal": "jade00-normal.png"
+    },
+    "jade01": {
+      "color": [
+        0.3199999928474426,
+        0.3799999952316284,
+        0.25
+      ],
+      "roughness": 0.28999999165534973,
+      "metalness": 0.0,
+      "texture": "jade01-color.png",
+      "normal": "jade01-normal.png"
+    },
+    "jade02": {
+      "color": [
+        0.3199999928474426,
+        0.3799999952316284,
+        0.25
+      ],
+      "roughness": 0.28999999165534973,
+      "metalness": 0.0,
+      "texture": "jade02-color.png",
+      "normal": "jade02-normal.png"
+    },
+    "jade03": {
+      "color": [
+        0.3199999928474426,
+        0.3799999952316284,
+        0.25
+      ],
+      "roughness": 0.28999999165534973,
+      "metalness": 0.0,
+      "texture": "jade03-color.png",
+      "normal": "jade03-normal.png"
+    },
+    "jade04": {
+      "color": [
+        0.3199999928474426,
+        0.3799999952316284,
+        0.25
+      ],
+      "roughness": 0.28999999165534973,
+      "metalness": 0.0,
+      "texture": "jade04-color.png",
+      "normal": "jade04-normal.png"
+    }
+  },
+  "meshes": [
+    {
+      "name": "Hanzi independent punched Ming card",
+      "group": "card",
+      "vertexOffset": 0,
+      "vertexCount": 18096,
+      "elements": [
+        {
+          "material": "card",
+          "offset": 579072,
+          "indexCount": 48456
+        },
+        {
+          "material": "edge",
+          "offset": 772896,
+          "indexCount": 49992
+        },
+        {
+          "material": "brass",
+          "offset": 972864,
+          "indexCount": 7680
+        }
+      ]
+    },
+    {
+      "name": "Hanzi celadon card corner upper left",
+      "group": "mount",
+      "vertexOffset": 1003584,
+      "vertexCount": 4290,
+      "elements": [
+        {
+          "material": "jade00",
+          "offset": 1140864,
+          "indexCount": 6228
+        },
+        {
+          "material": "brass",
+          "offset": 1165776,
+          "indexCount": 13920
+        },
+        {
+          "material": "jade",
+          "offset": 1221456,
+          "indexCount": 5520
+        }
+      ]
+    },
+    {
+      "name": "Hanzi celadon card corner lower left",
+      "group": "mount",
+      "vertexOffset": 1243536,
+      "vertexCount": 4290,
+      "elements": [
+        {
+          "material": "jade01",
+          "offset": 1380816,
+          "indexCount": 6228
+        },
+        {
+          "material": "brass",
+          "offset": 1405728,
+          "indexCount": 13920
+        },
+        {
+          "material": "jade",
+          "offset": 1461408,
+          "indexCount": 5520
+        }
+      ]
+    },
+    {
+      "name": "Hanzi celadon card corner lower right",
+      "group": "mount",
+      "vertexOffset": 1483488,
+      "vertexCount": 4290,
+      "elements": [
+        {
+          "material": "jade02",
+          "offset": 1620768,
+          "indexCount": 6228
+        },
+        {
+          "material": "brass",
+          "offset": 1645680,
+          "indexCount": 13920
+        },
+        {
+          "material": "jade",
+          "offset": 1701360,
+          "indexCount": 5520
+        }
+      ]
+    },
+    {
+      "name": "Hanzi six fixed jade support feet",
+      "group": "pocket",
+      "vertexOffset": 1723440,
+      "vertexCount": 792,
+      "elements": [
+        {
+          "material": "jade",
+          "offset": 1748784,
+          "indexCount": 4680
+        }
+      ]
+    },
+    {
+      "name": "Hanzi bamboo paper tag and eyelet",
+      "group": "tag",
+      "vertexOffset": 1767504,
+      "vertexCount": 20330,
+      "elements": [
+        {
+          "material": "tag",
+          "offset": 2418064,
+          "indexCount": 54948
+        },
+        {
+          "material": "edge",
+          "offset": 2637856,
+          "indexCount": 56736
+        },
+        {
+          "material": "brass",
+          "offset": 2864800,
+          "indexCount": 7680
+        }
+      ]
+    },
+    {
+      "name": "Hanzi card to tag braided loop",
+      "group": "carrier",
+      "vertexOffset": 2895520,
+      "vertexCount": 16584,
+      "elements": [
+        {
+          "material": "silk",
+          "offset": 3426208,
+          "indexCount": 66240
+        },
+        {
+          "material": "lightSilk",
+          "offset": 3691168,
+          "indexCount": 33120
+        }
+      ]
+    },
+    {
+      "name": "Hanzi pierced jade bead lattice and suspension",
+      "group": "charm",
+      "vertexOffset": 3823648,
+      "vertexCount": 28796,
+      "elements": [
+        {
+          "material": "silk",
+          "offset": 4745120,
+          "indexCount": 103728
+        },
+        {
+          "material": "lightSilk",
+          "offset": 5160032,
+          "indexCount": 23184
+        },
+        {
+          "material": "jade03",
+          "offset": 5252768,
+          "indexCount": 6348
+        },
+        {
+          "material": "jade04",
+          "offset": 5278160,
+          "indexCount": 9696
+        }
+      ]
+    },
+    {
+      "name": "Hanzi soft silk tassel and lower knot",
+      "group": "tassel",
+      "vertexOffset": 5316944,
+      "vertexCount": 36576,
+      "elements": [
+        {
+          "material": "silk",
+          "offset": 6487376,
+          "indexCount": 177072
+        },
+        {
+          "material": "lightSilk",
+          "offset": 7195664,
+          "indexCount": 39600
+        }
+      ]
+    }
+  ],
+  "textures": {
+    "jade04-normal.png": "59e7c296871a5327e61439e44665bec35f59362918356e020026718284d9563f",
+    "jade00-color.png": "560c27b41670631b4b75ea57aee81488b6907d7765358e33dc76d7e33cbca6f0",
+    "jade01-normal.png": "03bddb2eea67164dded075e7bd0e78d9057c16984795e79c579251f399b5b141",
+    "card-color.png": "a85aad1a98ecd3793c9f0294c6b0a934b23f690119b4d2d2d8eaac722ee37b50",
+    "jade03-normal.png": "3e1a786e755ae47bc0562b2075b46c78b567db5a70ae7a34a0c160c194734c76",
+    "jade01-color.png": "e0deae5fec173dc92541f2cf998a7269e105fa5c49ec66193601c99f0dfb7706",
+    "jade00-normal.png": "bda31909f0ab1eaff656c0556622e0b0b9da104f0dc7f7990af23607f072f3f5",
+    "jade04-color.png": "1f9edb940ce6831ee5bf50968427b4a07c87cb553fe74718a8d0afcc43e36662",
+    "jade02-color.png": "8d62910143bba70003933e0865c744c70a212b62fda9238066ebd8917f104927",
+    "tag-normal.png": "1243c44bf7b01f3811b21a0cbcb4925d65349e38dd59066c575741fb42e8f717",
+    "jade02-normal.png": "1e8281685d09249d5a6a5ec234c4f9969dd47a12f6737670a631ab34b7e721fa",
+    "card-normal.png": "0dc633c5a5f32c875a40449246e00d2da0f568c33d251fa0f1e5ddeb89bfe404",
+    "tag-color.png": "3bbd488b638a8fb6f4a6bbe97208fbaaa9ed027ca29be2ff3590f925902c88eb",
+    "jade03-color.png": "a9e69d22f2884b3a88d924f825a2f6485da38a0899550f7a7e89fcaf84b0c00f"
+  },
+  "joint": [
+    0.07299999833106995,
+    0.00864547211676836,
+    -0.05999999865889549
+  ],
+  "pendantJoint": [
+    0.06699999999999999,
+    0.017,
+    -0.11
+  ],
+  "tasselJoint": [
+    0.083,
+    0.011,
+    0.072
+  ],
+  "mounts": {
+    "Hanzi celadon card corner upper left": {
+      "pivot": [
+        -0.07100000000000001,
+        0.009772956371307373,
+        -0.116
+      ],
+      "openingRadians": -1.8325957145940461
+    },
+    "Hanzi celadon card corner lower left": {
+      "pivot": [
+        -0.07100000000000001,
+        0.009481360204517841,
+        0.06
+      ],
+      "openingRadians": 1.8325957145940461
+    },
+    "Hanzi celadon card corner lower right": {
+      "pivot": [
+        0.049,
+        0.009559816680848598,
+        0.06
+      ],
+      "openingRadians": 1.8325957145940461
+    }
+  }
+}

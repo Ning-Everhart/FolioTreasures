@@ -1,0 +1,212 @@
+{
+  "version": 8,
+  "sourceID": "rijksmuseum",
+  "unit": "metre",
+  "stride": 32,
+  "byteCount": 3722656,
+  "sha256": "055c5fe066b26aaee12eeeb910e50be5a7ebe1f1f1bed4455b1d3df636fe96ca",
+  "sourceSceneSHA256": "f308d127b82e56f23b6397cd9593a7726e35486ec3bbaad9f90c4a18d4c2e451",
+  "materials": {
+    "edge": {
+      "color": [
+        0.7599999904632568,
+        0.6800000071525574,
+        0.5299999713897705
+      ],
+      "roughness": 0.8799999952316284,
+      "metalness": 0.0
+    },
+    "brass": {
+      "color": [
+        0.46000000834465027,
+        0.24500000476837158,
+        0.0729999989271164
+      ],
+      "roughness": 0.3400000035762787,
+      "metalness": 0.8299999833106995
+    },
+    "navyPaper": {
+      "color": [
+        0.11500000208616257,
+        0.012000000104308128,
+        0.017999999225139618
+      ],
+      "roughness": 0.5,
+      "metalness": 0.0
+    },
+    "paperFront": {
+      "color": [
+        0.95,
+        0.91,
+        0.83
+      ],
+      "roughness": 0.86,
+      "metalness": 0,
+      "texture": "paper-blank.png",
+      "normal": "paper-normal.png"
+    },
+    "paperBack": {
+      "color": [
+        0.95,
+        0.91,
+        0.83
+      ],
+      "roughness": 0.86,
+      "metalness": 0,
+      "texture": "paper-blank.png",
+      "normal": "paper-normal.png"
+    },
+    "paperEdge": {
+      "color": [
+        0.7599999904632568,
+        0.6800000071525574,
+        0.5299999713897705
+      ],
+      "roughness": 0.8799999952316284,
+      "metalness": 0.0
+    },
+    "binding": {
+      "color": [
+        0.95,
+        0.91,
+        0.83
+      ],
+      "roughness": 0.5,
+      "metalness": 0,
+      "texture": "binding-color.png",
+      "normal": "binding-normal.png"
+    },
+    "wood-grip": {
+      "color": [
+        0.014000000432133675,
+        0.008999999612569809,
+        0.006000000052154064
+      ],
+      "roughness": 0.3100000023841858,
+      "metalness": 0.0,
+      "texture": "wood-grip-color.png"
+    }
+  },
+  "meshes": [
+    {
+      "name": "Rijks approved cotton leaf",
+      "group": "paper",
+      "vertexOffset": 0,
+      "vertexCount": 17658,
+      "elements": [
+        {
+          "material": "paperFront",
+          "offset": 565056,
+          "indexCount": 51840
+        },
+        {
+          "material": "paperBack",
+          "offset": 772416,
+          "indexCount": 51840
+        },
+        {
+          "material": "paperEdge",
+          "offset": 979776,
+          "indexCount": 2256
+        }
+      ]
+    },
+    {
+      "name": "Rijks underlying leaf 0",
+      "group": "support",
+      "vertexOffset": 988800,
+      "vertexCount": 1850,
+      "elements": [
+        {
+          "material": "edge",
+          "offset": 1048000,
+          "indexCount": 11088
+        }
+      ]
+    },
+    {
+      "name": "Rijks underlying leaf 1",
+      "group": "support",
+      "vertexOffset": 1092352,
+      "vertexCount": 1850,
+      "elements": [
+        {
+          "material": "edge",
+          "offset": 1151552,
+          "indexCount": 11088
+        }
+      ]
+    },
+    {
+      "name": "Rijks underlying leaf 2",
+      "group": "support",
+      "vertexOffset": 1195904,
+      "vertexCount": 1850,
+      "elements": [
+        {
+          "material": "edge",
+          "offset": 1255104,
+          "indexCount": 11088
+        }
+      ]
+    },
+    {
+      "name": "Rijks underlying leaf 3",
+      "group": "support",
+      "vertexOffset": 1299456,
+      "vertexCount": 1850,
+      "elements": [
+        {
+          "material": "edge",
+          "offset": 1358656,
+          "indexCount": 11088
+        }
+      ]
+    },
+    {
+      "name": "Rijks wine leather binding",
+      "group": "support",
+      "vertexOffset": 1403008,
+      "vertexCount": 1850,
+      "elements": [
+        {
+          "material": "binding",
+          "offset": 1462208,
+          "indexCount": 11088
+        }
+      ]
+    },
+    {
+      "name": "Rijks approved arch and tulip stamp",
+      "group": "stamp",
+      "vertexOffset": 1506560,
+      "vertexCount": 43321,
+      "elements": [
+        {
+          "material": "wood-grip",
+          "offset": 2892832,
+          "indexCount": 161280
+        },
+        {
+          "material": "brass",
+          "offset": 3537952,
+          "indexCount": 46176
+        }
+      ]
+    }
+  ],
+  "textures": {
+    "emblem-mask-color.png": "0d43d9e233827e00ba356b43013d940be211224401637ca39ae439c46a4b4f6c",
+    "paper-art-color.png": "b65ad74aa0251656426a7300c8339758104cdc35b432e9188aa71dc2cd174e44",
+    "binding-color.png": "6232a70e57ee6691dbf53c19d96f7cd5c3447aed559589ea5fa74af17b148dcb",
+    "paper-color.png": "ce90ab7d346e0ef57fd12e40c5a1f5fc9fea248f58492018cb505aaccd90d6cd",
+    "paper-blank.png": "b65ad74aa0251656426a7300c8339758104cdc35b432e9188aa71dc2cd174e44",
+    "reading-paper.png": "ea32211108a3c0253bbb59398edabd46e3db5095821e7fc97b89e2a2b76137a7",
+    "binding-normal.png": "345def889fd9e9841441e3de5e2c69cd837de728c637823b50b911be589cc12f",
+    "paper-normal.png": "d24d914dc45a3c78be77cf84bec7715771a8d06b60695622c23044e9474de422",
+    "wood-grip-color.png": "6662d8fd827f06731a4d99bb6129f6500cd36ac7daba6d57fac6d1a969d2798b",
+    "paper-stamped.png": "b65ad74aa0251656426a7300c8339758104cdc35b432e9188aa71dc2cd174e44"
+  },
+  "pageWidth": 0.21,
+  "pageHeight": 0.2823
+}

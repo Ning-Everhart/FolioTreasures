@@ -1,0 +1,272 @@
+{
+  "version": 2,
+  "sourceID": "met",
+  "unit": "metre",
+  "stride": 32,
+  "byteCount": 8261736,
+  "sha256": "cbfa9f0591a29148c87044c0b928cf4abd1a3e9ab6b9341432f7288f56d1d389",
+  "sourceSceneSHA256": "f219b56dcc5fe54ef9c7e8722256a08dba6ac6c94d278778bd5b4b05dcc97207",
+  "materials": {
+    "edge": {
+      "color": [
+        0.7599999904632568,
+        0.6800000071525574,
+        0.5299999713897705
+      ],
+      "roughness": 0.8799999952316284,
+      "metalness": 0.0
+    },
+    "brass": {
+      "color": [
+        0.46000000834465027,
+        0.24500000476837158,
+        0.0729999989271164
+      ],
+      "roughness": 0.3400000035762787,
+      "metalness": 0.8299999833106995
+    },
+    "silk": {
+      "color": [
+        0.006000000052154064,
+        0.012000000104308128,
+        0.03200000151991844
+      ],
+      "roughness": 0.5899999737739563,
+      "metalness": 0.0
+    },
+    "card": {
+      "color": [
+        0.95,
+        0.91,
+        0.83
+      ],
+      "roughness": 0.86,
+      "metalness": 0,
+      "texture": "card-color.png",
+      "normal": "card-normal.png"
+    },
+    "pocket": {
+      "color": [
+        0.95,
+        0.91,
+        0.83
+      ],
+      "roughness": 0.86,
+      "metalness": 0,
+      "texture": "pocket-color.png",
+      "normal": "pocket-normal.png"
+    },
+    "backing": {
+      "color": [
+        0.95,
+        0.91,
+        0.83
+      ],
+      "roughness": 0.86,
+      "metalness": 0,
+      "texture": "backing-color.png",
+      "normal": "backing-normal.png"
+    },
+    "tag": {
+      "color": [
+        0.95,
+        0.91,
+        0.83
+      ],
+      "roughness": 0.86,
+      "metalness": 0,
+      "texture": "tag-color.png",
+      "normal": "tag-normal.png"
+    },
+    "enamel-charm": {
+      "color": [
+        0.00800000037997961,
+        0.020999999716877937,
+        0.06499999761581421
+      ],
+      "roughness": 0.28999999165534973,
+      "metalness": 0.1599999964237213,
+      "texture": "enamel-charm-color.png"
+    }
+  },
+  "meshes": [
+    {
+      "name": "Met independent punched card",
+      "group": "card",
+      "vertexOffset": 0,
+      "vertexCount": 16810,
+      "elements": [
+        {
+          "material": "card",
+          "offset": 537920,
+          "indexCount": 48444
+        },
+        {
+          "material": "edge",
+          "offset": 731696,
+          "indexCount": 49992
+        }
+      ]
+    },
+    {
+      "name": "Met40 single-arch blue-gold pocket front",
+      "group": "pocket",
+      "vertexOffset": 931664,
+      "vertexCount": 48682,
+      "elements": [
+        {
+          "material": "pocket",
+          "offset": 2489488,
+          "indexCount": 144000
+        },
+        {
+          "material": "edge",
+          "offset": 3065488,
+          "indexCount": 148080
+        }
+      ]
+    },
+    {
+      "name": "Met40 separate lower mounting corners and band",
+      "group": "pocket",
+      "vertexOffset": 3657808,
+      "vertexCount": 12050,
+      "elements": [
+        {
+          "material": "pocket",
+          "offset": 4043408,
+          "indexCount": 34560
+        },
+        {
+          "material": "edge",
+          "offset": 4181648,
+          "indexCount": 37728
+        }
+      ]
+    },
+    {
+      "name": "Met40 wine damask rounded backing",
+      "group": "pocket",
+      "vertexOffset": 4332560,
+      "vertexCount": 26082,
+      "elements": [
+        {
+          "material": "backing",
+          "offset": 5167184,
+          "indexCount": 76800
+        },
+        {
+          "material": "edge",
+          "offset": 5474384,
+          "indexCount": 79680
+        }
+      ]
+    },
+    {
+      "name": "Met40 folded pocket edge -1",
+      "group": "pocket",
+      "vertexOffset": 5793104,
+      "vertexCount": 546,
+      "elements": [
+        {
+          "material": "edge",
+          "offset": 5810576,
+          "indexCount": 3264
+        }
+      ]
+    },
+    {
+      "name": "Met40 folded pocket edge 1",
+      "group": "pocket",
+      "vertexOffset": 5823632,
+      "vertexCount": 546,
+      "elements": [
+        {
+          "material": "edge",
+          "offset": 5841104,
+          "indexCount": 3264
+        }
+      ]
+    },
+    {
+      "name": "Met arched topic tag and eyelets",
+      "group": "tag",
+      "vertexOffset": 5854160,
+      "vertexCount": 11648,
+      "elements": [
+        {
+          "material": "tag",
+          "offset": 6226896,
+          "indexCount": 22266
+        },
+        {
+          "material": "edge",
+          "offset": 6315960,
+          "indexCount": 22428
+        },
+        {
+          "material": "brass",
+          "offset": 6405672,
+          "indexCount": 15360
+        },
+        {
+          "material": "silk",
+          "offset": 6467112,
+          "indexCount": 4800
+        }
+      ]
+    },
+    {
+      "name": "Met navy ribbon through card",
+      "group": "carrier",
+      "vertexOffset": 6486312,
+      "vertexCount": 2030,
+      "elements": [
+        {
+          "material": "silk",
+          "offset": 6551272,
+          "indexCount": 12168
+        }
+      ]
+    },
+    {
+      "name": "Met linked miniature amphora",
+      "group": "charm",
+      "vertexOffset": 6599944,
+      "vertexCount": 30652,
+      "elements": [
+        {
+          "material": "brass",
+          "offset": 7580808,
+          "indexCount": 158724
+        },
+        {
+          "material": "enamel-charm",
+          "offset": 8215704,
+          "indexCount": 11508
+        }
+      ]
+    }
+  ],
+  "textures": {
+    "backing-normal.png": "ddb0423c8f1c301576e565df011c17cfa5db1b66064a85af95183fcdf1296a71",
+    "pocket-normal.png": "84401833b1baae1829907e3d93a8209279052b5f08b143e9265b38f63705925e",
+    "card-color.png": "5e161fee534c40fe65fc19d9a77da5f3d20b63608e1e566784602084f497cab4",
+    "backing-color.png": "7173b6b8ad112aab53cd543ed5709f2a3f6772c97e4fc8d5bc38e9f607fc81fa",
+    "pocket-color.png": "449982ddc9472b71eb6c63f183d5ef571010535c217d9b61c5b669733e8ae96b",
+    "tag-normal.png": "ef998fa792bb3af37a246a5ebae3ea391fda42e0fa7b5d1cf6f35e644d716060",
+    "card-normal.png": "b99fffb90e087cf6f68f813ee25e2e214843cfe5bfcdf9ad133b20e65a8dda40",
+    "tag-color.png": "ad08674bc73d39ec05cabd4c8403b17bfb383f49bdc32a31d9b5926b25f439e8",
+    "enamel-charm-color.png": "c5e7a23d689717936c5fb6d5d61fb6fbdd3520184aa1675bb6c333d76105e43d"
+  },
+  "joint": [
+    0.072,
+    0.008,
+    -0.082
+  ],
+  "tasselJoint": [
+    0.072,
+    0.008,
+    -0.046
+  ]
+}

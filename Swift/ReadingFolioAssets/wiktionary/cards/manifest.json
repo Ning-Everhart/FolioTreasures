@@ -1,0 +1,377 @@
+{
+  "version": 4,
+  "sourceID": "wiktionary",
+  "unit": "metre",
+  "stride": 32,
+  "byteCount": 8780780,
+  "sha256": "c18e656bbb0fb00a0590bf7c89609ed369efcace3239ba41a149eef8fd6bf4d8",
+  "sourceSceneSHA256": "1e05d792ecbdd4061d4efa619fa0017ed51abeed95b7f28f0c77b6ff59cab9bd",
+  "materials": {
+    "edge": {
+      "color": [
+        0.7599999904632568,
+        0.6800000071525574,
+        0.5299999713897705
+      ],
+      "roughness": 0.8799999952316284,
+      "metalness": 0.0
+    },
+    "brass": {
+      "color": [
+        0.46000000834465027,
+        0.24500000476837158,
+        0.0729999989271164
+      ],
+      "roughness": 0.3400000035762787,
+      "metalness": 0.8299999833106995
+    },
+    "cloth": {
+      "color": [
+        0.008999999612569809,
+        0.019999999552965164,
+        0.03500000014901161
+      ],
+      "roughness": 0.8700000047683716,
+      "metalness": 0.0
+    },
+    "navy": {
+      "color": [
+        0.00800000037997961,
+        0.019999999552965164,
+        0.03799999877810478
+      ],
+      "roughness": 0.5199999809265137,
+      "metalness": 0.20000000298023224
+    },
+    "leatherEdge": {
+      "color": [
+        0.07500000298023224,
+        0.008999999612569809,
+        0.014000000432133675
+      ],
+      "roughness": 0.5,
+      "metalness": 0.0
+    },
+    "silk": {
+      "color": [
+        0.007000000216066837,
+        0.01600000075995922,
+        0.03099999949336052
+      ],
+      "roughness": 0.6399999856948853,
+      "metalness": 0.0
+    },
+    "wine": {
+      "color": [
+        0.08299999684095383,
+        0.008999999612569809,
+        0.014999999664723873
+      ],
+      "roughness": 0.6600000262260437,
+      "metalness": 0.0
+    },
+    "silver": {
+      "color": [
+        0.44999998807907104,
+        0.41999998688697815,
+        0.36000001430511475
+      ],
+      "roughness": 0.28999999165534973,
+      "metalness": 0.8799999952316284
+    },
+    "card": {
+      "color": [
+        0.95,
+        0.91,
+        0.83
+      ],
+      "roughness": 0.86,
+      "metalness": 0,
+      "texture": "card-color.png",
+      "normal": "card-normal.png"
+    },
+    "pocket": {
+      "color": [
+        0.95,
+        0.91,
+        0.83
+      ],
+      "roughness": 0.5,
+      "metalness": 0,
+      "texture": "pocket-color.png",
+      "normal": "pocket-normal.png",
+      "roughnessTexture": "pocket-roughness.png",
+      "metalnessTexture": "pocket-metallic.png"
+    },
+    "tag": {
+      "color": [
+        0.95,
+        0.91,
+        0.83
+      ],
+      "roughness": 0.86,
+      "metalness": 0,
+      "texture": "tag-color.png",
+      "normal": "tag-normal.png"
+    },
+    "backing": {
+      "color": [
+        0.95,
+        0.91,
+        0.83
+      ],
+      "roughness": 0.86,
+      "metalness": 0,
+      "texture": "backing-color.png",
+      "normal": "backing-normal.png"
+    },
+    "slip0": {
+      "color": [
+        0.95,
+        0.91,
+        0.83
+      ],
+      "roughness": 0.86,
+      "metalness": 0,
+      "texture": "slip0-color.png",
+      "normal": "slip0-normal.png"
+    },
+    "slip1": {
+      "color": [
+        0.95,
+        0.91,
+        0.83
+      ],
+      "roughness": 0.86,
+      "metalness": 0,
+      "texture": "slip1-color.png",
+      "normal": "slip1-normal.png"
+    }
+  },
+  "meshes": [
+    {
+      "name": "Wik punched language card and eyelet",
+      "group": "card",
+      "vertexOffset": 0,
+      "vertexCount": 18086,
+      "elements": [
+        {
+          "material": "card",
+          "offset": 578752,
+          "indexCount": 48438
+        },
+        {
+          "material": "edge",
+          "offset": 772504,
+          "indexCount": 49998
+        },
+        {
+          "material": "brass",
+          "offset": 972496,
+          "indexCount": 7680
+        }
+      ]
+    },
+    {
+      "name": "Wik asymmetric stepped leather pocket",
+      "group": "pocket",
+      "vertexOffset": 1003216,
+      "vertexCount": 22862,
+      "elements": [
+        {
+          "material": "pocket",
+          "offset": 1734800,
+          "indexCount": 67200
+        },
+        {
+          "material": "leatherEdge",
+          "offset": 2003600,
+          "indexCount": 69960
+        }
+      ]
+    },
+    {
+      "name": "Wik independent blue-gold backing",
+      "group": "pocket",
+      "vertexOffset": 2283440,
+      "vertexCount": 15280,
+      "elements": [
+        {
+          "material": "backing",
+          "offset": 2772400,
+          "indexCount": 44736
+        },
+        {
+          "material": "navy",
+          "offset": 2951344,
+          "indexCount": 46932
+        }
+      ]
+    },
+    {
+      "name": "Wik separate collected slip 0",
+      "group": "pocket",
+      "vertexOffset": 3139072,
+      "vertexCount": 16206,
+      "elements": [
+        {
+          "material": "slip0",
+          "offset": 3657664,
+          "indexCount": 47520
+        },
+        {
+          "material": "edge",
+          "offset": 3847744,
+          "indexCount": 49704
+        }
+      ]
+    },
+    {
+      "name": "Wik separate collected slip 1",
+      "group": "pocket",
+      "vertexOffset": 4046560,
+      "vertexCount": 16206,
+      "elements": [
+        {
+          "material": "slip1",
+          "offset": 4565152,
+          "indexCount": 47520
+        },
+        {
+          "material": "edge",
+          "offset": 4755232,
+          "indexCount": 49704
+        }
+      ]
+    },
+    {
+      "name": "Wik separate folded leather edge -1",
+      "group": "pocket",
+      "vertexOffset": 4954048,
+      "vertexCount": 360,
+      "elements": [
+        {
+          "material": "leatherEdge",
+          "offset": 4965568,
+          "indexCount": 2148
+        }
+      ]
+    },
+    {
+      "name": "Wik separate folded leather edge 1",
+      "group": "pocket",
+      "vertexOffset": 4974160,
+      "vertexCount": 360,
+      "elements": [
+        {
+          "material": "leatherEdge",
+          "offset": 4985680,
+          "indexCount": 2148
+        }
+      ]
+    },
+    {
+      "name": "Wik language tag and eyelet",
+      "group": "tag",
+      "vertexOffset": 4994272,
+      "vertexCount": 20320,
+      "elements": [
+        {
+          "material": "tag",
+          "offset": 5644512,
+          "indexCount": 54942
+        },
+        {
+          "material": "edge",
+          "offset": 5864280,
+          "indexCount": 56790
+        },
+        {
+          "material": "brass",
+          "offset": 6091440,
+          "indexCount": 7680
+        }
+      ]
+    },
+    {
+      "name": "Wik navy-wine carrier loop",
+      "group": "carrier",
+      "vertexOffset": 6122160,
+      "vertexCount": 16584,
+      "elements": [
+        {
+          "material": "silk",
+          "offset": 6652848,
+          "indexCount": 66240
+        },
+        {
+          "material": "wine",
+          "offset": 6917808,
+          "indexCount": 33120
+        }
+      ]
+    },
+    {
+      "name": "Wik envelope and upper-eyelet chain",
+      "group": "charm",
+      "vertexOffset": 7050288,
+      "vertexCount": 12211,
+      "elements": [
+        {
+          "material": "brass",
+          "offset": 7441040,
+          "indexCount": 69408
+        },
+        {
+          "material": "silver",
+          "offset": 7718672,
+          "indexCount": 903
+        }
+      ]
+    },
+    {
+      "name": "Wik tied braid tail and fine tassel",
+      "group": "tassel",
+      "vertexOffset": 7722284,
+      "vertexCount": 19032,
+      "elements": [
+        {
+          "material": "wine",
+          "offset": 8331308,
+          "indexCount": 41616
+        },
+        {
+          "material": "silk",
+          "offset": 8497772,
+          "indexCount": 70752
+        }
+      ]
+    }
+  ],
+  "textures": {
+    "backing-normal.png": "53dedc969837692b15669ae1ba91c70b2c034124f6964817c10640c3c95766a6",
+    "pocket-metallic.png": "c1b8d7ea5e641b3940442987f9e4e7ac4e3481744e716c1ba4d25f065c413bf7",
+    "pocket-normal.png": "dc713cafac9d6fe039329393f1f6514ba83dffed282cb5a08ae4090af83f6e46",
+    "card-color.png": "24ab8d1c07f82e7e09be4933c556a853c4c507efb416da70621f7ac131635b22",
+    "pocket-roughness.png": "413d7459a57b7453269518db8bf566f66060c3b45636e630a018130e44b6284a",
+    "slip1-normal.png": "7854f0425113427e75dd8c7eea0206463f7f3b6585bdf670c86669be23968d42",
+    "backing-color.png": "c30b6014c0515c425f6343a26af517eb3f09d52f4c792dfd1ba173f6e30e26fd",
+    "slip0-color.png": "9d600af3fd3edc81664fe8e440d0576f7e24b262eb799b99b597b10e6745c9f7",
+    "pocket-color.png": "fa32e15ace2922af75c705b91ac9dd4103e214678dda6ac6eee2d3c56aebcf95",
+    "slip1-color.png": "34864f3d125801d62c13351f4adda6b9aa87e60bb9b7daa1a00fac8143d03add",
+    "tag-normal.png": "b9abed7c8865e435fc7ea19a391e2ee1ac1ecfd360de9071ed74c23757f46ba0",
+    "slip0-normal.png": "b260e0dea83b3cda6e4e4b15199b06ac373f218d39662e1bc073fda4b11f4121",
+    "card-normal.png": "5ba8a00e9023ad55c920009f29ebb9bae972e226e7d0cca88618dd74b0c78d2b",
+    "tag-color.png": "661ad81cd59e907ea5a205456ba3e917994107948e0dd5c777020e6061792e8e"
+  },
+  "joint": [
+    0.074,
+    0.0131,
+    -0.079
+  ],
+  "tasselJoint": [
+    0.083,
+    0.02,
+    -0.1
+  ]
+}

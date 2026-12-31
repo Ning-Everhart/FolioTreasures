@@ -1,0 +1,276 @@
+{
+  "version": 3,
+  "sourceID": "nasa",
+  "unit": "metre",
+  "stride": 32,
+  "byteCount": 6098144,
+  "sha256": "b7771960ddaeecbd0afaf3c801d528d131d03d5f1f94d8ec1e637f569c20c045",
+  "sourceSceneSHA256": "64395d27da29f142054407698709b009c39d316c1c0c43d07b658d5528abaa4b",
+  "materials": {
+    "edge": {
+      "color": [
+        0.7599999904632568,
+        0.6800000071525574,
+        0.5299999713897705
+      ],
+      "roughness": 0.8799999952316284,
+      "metalness": 0.0
+    },
+    "brass": {
+      "color": [
+        0.46000000834465027,
+        0.24500000476837158,
+        0.0729999989271164
+      ],
+      "roughness": 0.3400000035762787,
+      "metalness": 0.8299999833106995
+    },
+    "silk": {
+      "color": [
+        0.004000000189989805,
+        0.009999999776482582,
+        0.019999999552965164
+      ],
+      "roughness": 0.6399999856948853,
+      "metalness": 0.0
+    },
+    "navyPaper": {
+      "color": [
+        0.007000000216066837,
+        0.01600000075995922,
+        0.032999999821186066
+      ],
+      "roughness": 0.8700000047683716,
+      "metalness": 0.0
+    },
+    "leatherEdge": {
+      "color": [
+        0.007000000216066837,
+        0.01600000075995922,
+        0.032999999821186066
+      ],
+      "roughness": 0.5,
+      "metalness": 0.0
+    },
+    "card": {
+      "color": [
+        0.95,
+        0.91,
+        0.83
+      ],
+      "roughness": 0.86,
+      "metalness": 0,
+      "texture": "card-color.png",
+      "normal": "card-normal.png"
+    },
+    "pocket": {
+      "color": [
+        0.95,
+        0.91,
+        0.83
+      ],
+      "roughness": 0.5,
+      "metalness": 0,
+      "texture": "pocket-color.png",
+      "normal": "pocket-normal.png",
+      "roughnessTexture": "pocket-roughness.png",
+      "metalnessTexture": "pocket-metallic.png"
+    },
+    "moon": {
+      "color": [
+        0.95,
+        0.91,
+        0.83
+      ],
+      "roughness": 0.86,
+      "metalness": 0,
+      "texture": "moon-color.png",
+      "normal": "moon-normal.png"
+    },
+    "tag": {
+      "color": [
+        0.95,
+        0.91,
+        0.83
+      ],
+      "roughness": 0.86,
+      "metalness": 0,
+      "texture": "tag-color.png",
+      "normal": "tag-normal.png"
+    },
+    "enamel-charm": {
+      "color": [
+        0.00800000037997961,
+        0.020999999716877937,
+        0.06499999761581421
+      ],
+      "roughness": 0.28999999165534973,
+      "metalness": 0.1599999964237213,
+      "texture": "enamel-charm-color.png"
+    }
+  },
+  "meshes": [
+    {
+      "name": "NASA independent punched galaxy card",
+      "group": "card",
+      "vertexOffset": 0,
+      "vertexCount": 18096,
+      "elements": [
+        {
+          "material": "card",
+          "offset": 579072,
+          "indexCount": 48456
+        },
+        {
+          "material": "edge",
+          "offset": 772896,
+          "indexCount": 57672
+        }
+      ]
+    },
+    {
+      "name": "NASA separate U-scoop star-chart pocket",
+      "group": "pocket",
+      "vertexOffset": 1003584,
+      "vertexCount": 22862,
+      "elements": [
+        {
+          "material": "pocket",
+          "offset": 1735168,
+          "indexCount": 67200
+        },
+        {
+          "material": "leatherEdge",
+          "offset": 2003968,
+          "indexCount": 69960
+        }
+      ]
+    },
+    {
+      "name": "NASA folded pocket gusset -1",
+      "group": "pocket",
+      "vertexOffset": 2283808,
+      "vertexCount": 360,
+      "elements": [
+        {
+          "material": "leatherEdge",
+          "offset": 2295328,
+          "indexCount": 2148
+        }
+      ]
+    },
+    {
+      "name": "NASA folded pocket gusset 1",
+      "group": "pocket",
+      "vertexOffset": 2303920,
+      "vertexCount": 360,
+      "elements": [
+        {
+          "material": "leatherEdge",
+          "offset": 2315440,
+          "indexCount": 2148
+        }
+      ]
+    },
+    {
+      "name": "NASA mounted moon card and corner mounts",
+      "group": "pocket",
+      "vertexOffset": 2324032,
+      "vertexCount": 16218,
+      "elements": [
+        {
+          "material": "moon",
+          "offset": 2843008,
+          "indexCount": 47520
+        },
+        {
+          "material": "edge",
+          "offset": 3033088,
+          "indexCount": 49704
+        },
+        {
+          "material": "navyPaper",
+          "offset": 3231904,
+          "indexCount": 48
+        }
+      ]
+    },
+    {
+      "name": "NASA topic tag and eyelets",
+      "group": "tag",
+      "vertexOffset": 3232096,
+      "vertexCount": 22218,
+      "elements": [
+        {
+          "material": "tag",
+          "offset": 3943072,
+          "indexCount": 55872
+        },
+        {
+          "material": "navyPaper",
+          "offset": 4166560,
+          "indexCount": 57000
+        },
+        {
+          "material": "brass",
+          "offset": 4394560,
+          "indexCount": 15360
+        }
+      ]
+    },
+    {
+      "name": "NASA three-strand navy cord",
+      "group": "carrier",
+      "vertexOffset": 4456000,
+      "vertexCount": 15600,
+      "elements": [
+        {
+          "material": "silk",
+          "offset": 4955200,
+          "indexCount": 93456
+        }
+      ]
+    },
+    {
+      "name": "NASA linked ringed planet",
+      "group": "charm",
+      "vertexOffset": 5329024,
+      "vertexCount": 13745,
+      "elements": [
+        {
+          "material": "brass",
+          "offset": 5768864,
+          "indexCount": 76800
+        },
+        {
+          "material": "enamel-charm",
+          "offset": 6076064,
+          "indexCount": 5520
+        }
+      ]
+    }
+  ],
+  "textures": {
+    "pocket-metallic.png": "d23f194de63ae3ad5a87191254ade1267081be82440a315e94894ec8057da302",
+    "pocket-normal.png": "c3f297b79aa0d3c7a5577c8dd9c64e707ebe77b9fd835f1912755db9e7e5bebb",
+    "card-color.png": "d39c02544a4afda2c04698b7cc5b1dbc9e14faf9b8949f0e7a29b4969228b89d",
+    "pocket-roughness.png": "420a13af57ca16325b17fe3b85f943485e5f62022f59ecac8f76551a17c2ea73",
+    "moon-color.png": "c3affa36e772b0c7112910c0640681a03908cf6a7fba585fed287b4aca7475fe",
+    "pocket-color.png": "08182842ecc4a2d21d284fccefb326a1f2908e04cdf0bbc32cc1f2126e795abb",
+    "moon-normal.png": "921da82e473f30461791f30caf8b583903adaf2da1d945035005ce7481ba2f52",
+    "tag-normal.png": "57fb99dda21f7189f883d30002fd32b223490a777042b76809fea7d9cda64f3b",
+    "card-normal.png": "b844c227fda0a7d0e7f2525b1efd46882e0e5668c85fe0a22bd0be7fcdc0d7aa",
+    "tag-color.png": "a7984979eb6edb56773bfa76bcbb1e16d65751c78f296d7046999119e4c02f3a",
+    "enamel-charm-color.png": "129186e189e11971491cd3215a45fa5667fc3b8e617ca7b445ce4a2a2ded08a7"
+  },
+  "joint": [
+    0.109,
+    0.008,
+    -0.073
+  ],
+  "tasselJoint": [
+    0.109,
+    0.008,
+    -0.023
+  ]
+}

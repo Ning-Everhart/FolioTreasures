@@ -1,0 +1,412 @@
+{
+  "version": 1,
+  "unit": "metre",
+  "stride": 32,
+  "byteCount": 8941416,
+  "sha256": "6ab33b4021b19833938df8783f8ecdef2d6f6350c1540f6278f7fd26fd2c2ab5",
+  "sourceSceneSHA256": "e1a17f02050e8c8df634744f30e4517d9b88400d34432fadcecd01bf4b903610",
+  "materials": {
+    "edge": {
+      "color": [
+        0.76,
+        0.68,
+        0.53
+      ],
+      "roughness": 0.88,
+      "metalness": 0
+    },
+    "brass": {
+      "color": [
+        0.46,
+        0.245,
+        0.073
+      ],
+      "roughness": 0.34,
+      "metalness": 0.83
+    },
+    "silk": {
+      "color": [
+        0.006,
+        0.025,
+        0.018
+      ],
+      "roughness": 0.7,
+      "metalness": 0
+    },
+    "pearl": {
+      "color": [
+        0.83,
+        0.76,
+        0.61
+      ],
+      "roughness": 0.22,
+      "metalness": 0.12
+    },
+    "occluder": {
+      "color": [
+        0,
+        0,
+        0
+      ],
+      "roughness": 1,
+      "metalness": 0
+    },
+    "card": {
+      "color": [
+        0.95,
+        0.91,
+        0.83
+      ],
+      "roughness": 0.86,
+      "metalness": 0,
+      "texture": "card-color.png",
+      "normal": "card-normal.png"
+    },
+    "pocket": {
+      "color": [
+        0.95,
+        0.91,
+        0.83
+      ],
+      "roughness": 0.86,
+      "metalness": 0,
+      "texture": "pocket-color.png",
+      "normal": "pocket-normal.png"
+    },
+    "tag": {
+      "color": [
+        0.95,
+        0.91,
+        0.83
+      ],
+      "roughness": 0.86,
+      "metalness": 0,
+      "texture": "tag-color.png",
+      "normal": "tag-normal.png"
+    },
+    "lion": {
+      "color": [
+        0.95,
+        0.91,
+        0.83
+      ],
+      "roughness": 0.38,
+      "metalness": 0.65,
+      "texture": "lion-color.png"
+    }
+  },
+  "meshes": [
+    {
+      "name": "Independent punched collectible card",
+      "group": "card",
+      "vertexOffset": 0,
+      "vertexCount": 16810,
+      "elements": [
+        {
+          "material": "card",
+          "offset": 537920,
+          "indexCount": 48444
+        },
+        {
+          "material": "edge",
+          "offset": 731696,
+          "indexCount": 49992
+        }
+      ]
+    },
+    {
+      "name": "Open iris paper pocket — separate front",
+      "group": "pocket",
+      "vertexOffset": 931664,
+      "vertexCount": 29302,
+      "elements": [
+        {
+          "material": "pocket",
+          "offset": 1869328,
+          "indexCount": 86400
+        },
+        {
+          "material": "edge",
+          "offset": 2214928,
+          "indexCount": 89400
+        }
+      ]
+    },
+    {
+      "name": "Pocket folded side gusset -1",
+      "group": "pocket",
+      "vertexOffset": 2572528,
+      "vertexCount": 390,
+      "elements": [
+        {
+          "material": "edge",
+          "offset": 2585008,
+          "indexCount": 2328
+        }
+      ]
+    },
+    {
+      "name": "Pocket folded side gusset 1",
+      "group": "pocket",
+      "vertexOffset": 2594320,
+      "vertexCount": 390,
+      "elements": [
+        {
+          "material": "edge",
+          "offset": 2606800,
+          "indexCount": 2328
+        }
+      ]
+    },
+    {
+      "name": "Independent topic tag",
+      "group": "tag",
+      "vertexOffset": 2616112,
+      "vertexCount": 3558,
+      "elements": [
+        {
+          "material": "tag",
+          "offset": 2729968,
+          "indexCount": 9312
+        },
+        {
+          "material": "edge",
+          "offset": 2767216,
+          "indexCount": 9624
+        }
+      ]
+    },
+    {
+      "name": "Topic tag brass eyelet",
+      "group": "tag",
+      "vertexOffset": 2805712,
+      "vertexCount": 1280,
+      "elements": [
+        {
+          "material": "brass",
+          "offset": 2846672,
+          "indexCount": 7680
+        }
+      ]
+    },
+    {
+      "name": "Fine link through topic tag aperture",
+      "group": "tag",
+      "vertexOffset": 2877392,
+      "vertexCount": 1210,
+      "elements": [
+        {
+          "material": "silk",
+          "offset": 2916112,
+          "indexCount": 7200
+        }
+      ]
+    },
+    {
+      "name": "Dark-green card loop through actual aperture",
+      "group": "carrier",
+      "vertexOffset": 2944912,
+      "vertexCount": 1210,
+      "elements": [
+        {
+          "material": "silk",
+          "offset": 2983632,
+          "indexCount": 7200
+        }
+      ]
+    },
+    {
+      "name": "Fine wrapped silk knot at shared junction",
+      "group": "carrier",
+      "vertexOffset": 3012432,
+      "vertexCount": 1440,
+      "elements": [
+        {
+          "material": "silk",
+          "offset": 3058512,
+          "indexCount": 8592
+        }
+      ]
+    },
+    {
+      "name": "Continuous silk joint into pearl",
+      "group": "charm",
+      "vertexOffset": 3092880,
+      "vertexCount": 410,
+      "elements": [
+        {
+          "material": "silk",
+          "offset": 3106000,
+          "indexCount": 2400
+        }
+      ]
+    },
+    {
+      "name": "Pearl above lion charm",
+      "group": "charm",
+      "vertexOffset": 3115600,
+      "vertexCount": 922,
+      "elements": [
+        {
+          "material": "pearl",
+          "offset": 3145104,
+          "indexCount": 5520
+        }
+      ]
+    },
+    {
+      "name": "Pearl fine gold spacer 0.078",
+      "group": "charm",
+      "vertexOffset": 3167184,
+      "vertexCount": 1280,
+      "elements": [
+        {
+          "material": "brass",
+          "offset": 3208144,
+          "indexCount": 7680
+        }
+      ]
+    },
+    {
+      "name": "Pearl fine gold spacer 0.072",
+      "group": "charm",
+      "vertexOffset": 3238864,
+      "vertexCount": 1280,
+      "elements": [
+        {
+          "material": "brass",
+          "offset": 3279824,
+          "indexCount": 7680
+        }
+      ]
+    },
+    {
+      "name": "Lion charm upper connector",
+      "group": "charm",
+      "vertexOffset": 3310544,
+      "vertexCount": 1280,
+      "elements": [
+        {
+          "material": "brass",
+          "offset": 3351504,
+          "indexCount": 7680
+        }
+      ]
+    },
+    {
+      "name": "Lion charm hanging link",
+      "group": "charm",
+      "vertexOffset": 3382224,
+      "vertexCount": 1280,
+      "elements": [
+        {
+          "material": "brass",
+          "offset": 3423184,
+          "indexCount": 7680
+        }
+      ]
+    },
+    {
+      "name": "Gold lion charm — shaped bas-relief, not a full statuette",
+      "group": "charm",
+      "vertexOffset": 3453904,
+      "vertexCount": 43590,
+      "elements": [
+        {
+          "material": "lion",
+          "offset": 4848784,
+          "indexCount": 125490
+        },
+        {
+          "material": "brass",
+          "offset": 5350744,
+          "indexCount": 136050
+        }
+      ]
+    },
+    {
+      "name": "Green tassel soft wrapped head",
+      "group": "tassel",
+      "vertexOffset": 5894944,
+      "vertexCount": 922,
+      "elements": [
+        {
+          "material": "silk",
+          "offset": 5924448,
+          "indexCount": 5520
+        }
+      ]
+    },
+    {
+      "name": "Tassel suspension thread",
+      "group": "tassel",
+      "vertexOffset": 5946528,
+      "vertexCount": 610,
+      "elements": [
+        {
+          "material": "silk",
+          "offset": 5966048,
+          "indexCount": 3600
+        }
+      ]
+    },
+    {
+      "name": "78 individual green silk tassel threads",
+      "group": "tassel",
+      "vertexOffset": 5980448,
+      "vertexCount": 12480,
+      "elements": [
+        {
+          "material": "silk",
+          "offset": 6379808,
+          "indexCount": 71136
+        }
+      ]
+    },
+    {
+      "name": "Four fine gold tassel wraps",
+      "group": "tassel",
+      "vertexOffset": 6664352,
+      "vertexCount": 2880,
+      "elements": [
+        {
+          "material": "brass",
+          "offset": 6756512,
+          "indexCount": 17088
+        }
+      ]
+    },
+    {
+      "name": "Accepted AIC cover depth silhouette",
+      "group": "occluder",
+      "vertexOffset": 6824864,
+      "vertexCount": 38276,
+      "elements": [
+        {
+          "material": "occluder",
+          "offset": 8049696,
+          "indexCount": 222930
+        }
+      ]
+    }
+  ],
+  "textures": {
+    "pocket-normal.png": "d112b6c041c5b9cac682484e1168340a38e4e47d6ffb36640d9010edc028cd25",
+    "card-color.png": "983de15adebac9f42cf5be10bcb989ddada1a25ba1821f7f62a5acd47477db53",
+    "pocket-color.png": "c815d1b44905902c688cddd67f3774836aefe934e4da64ab57be9a4db79c4608",
+    "tag-normal.png": "92612bd6a5863ceda4e9e6110234f1d6887d9e11cf76f50ea3f7ce69f3d9f105",
+    "card-normal.png": "11fdd19f7cbff5fa20758af566190578b188ab13def56d900511eee872bc67ac",
+    "tag-color.png": "73d5ed037b582a724955e1ded237b3bd8819293b75fe0ddc02d68c3e75c94b2f",
+    "lion-color.png": "74cfceaf84eae5f1988d94f47524c790c8f0b8c3a7b5990cb529e5ea1b152b18"
+  },
+  "joint": [
+    0.069,
+    0.0115,
+    -0.08
+  ],
+  "tasselJoint": [
+    0.077,
+    0.009,
+    -0.067
+  ]
+}

@@ -1,0 +1,211 @@
+{
+  "version": 4,
+  "sourceID": "wiktionary",
+  "unit": "metre",
+  "stride": 32,
+  "byteCount": 10395584,
+  "sha256": "42f52ad80d13ef98739083f70ef34a379fe113b23c3b1831fc9f82e8886a965c",
+  "sourceSceneSHA256": "1e05d792ecbdd4061d4efa619fa0017ed51abeed95b7f28f0c77b6ff59cab9bd",
+  "materials": {
+    "edge": {
+      "color": [
+        0.7599999904632568,
+        0.6800000071525574,
+        0.5299999713897705
+      ],
+      "roughness": 0.8799999952316284,
+      "metalness": 0.0
+    },
+    "brass": {
+      "color": [
+        0.46000000834465027,
+        0.24500000476837158,
+        0.0729999989271164
+      ],
+      "roughness": 0.3400000035762787,
+      "metalness": 0.8299999833106995
+    },
+    "cloth": {
+      "color": [
+        0.008999999612569809,
+        0.019999999552965164,
+        0.03500000014901161
+      ],
+      "roughness": 0.8700000047683716,
+      "metalness": 0.0
+    },
+    "navy": {
+      "color": [
+        0.00800000037997961,
+        0.019999999552965164,
+        0.03799999877810478
+      ],
+      "roughness": 0.5199999809265137,
+      "metalness": 0.20000000298023224
+    },
+    "paperFront": {
+      "color": [
+        0.95,
+        0.91,
+        0.83
+      ],
+      "roughness": 0.86,
+      "metalness": 0,
+      "texture": "paper-blank.png",
+      "normal": "paper-normal.png"
+    },
+    "paperBack": {
+      "color": [
+        0.95,
+        0.91,
+        0.83
+      ],
+      "roughness": 0.86,
+      "metalness": 0,
+      "texture": "paper-blank.png",
+      "normal": "paper-normal.png"
+    },
+    "paperEdge": {
+      "color": [
+        0.7599999904632568,
+        0.6800000071525574,
+        0.5299999713897705
+      ],
+      "roughness": 0.8799999952316284,
+      "metalness": 0.0
+    },
+    "wood": {
+      "color": [
+        0.054999999701976776,
+        0.013000000268220901,
+        0.004999999888241291
+      ],
+      "roughness": 0.3199999928474426,
+      "metalness": 0.0,
+      "texture": "wood-color.png"
+    }
+  },
+  "meshes": [
+    {
+      "name": "Wik original cotton paper",
+      "group": "paper",
+      "vertexOffset": 0,
+      "vertexCount": 53298,
+      "elements": [
+        {
+          "material": "paperFront",
+          "offset": 1705536,
+          "indexCount": 157920
+        },
+        {
+          "material": "paperBack",
+          "offset": 2337216,
+          "indexCount": 157920
+        },
+        {
+          "material": "paperEdge",
+          "offset": 2968896,
+          "indexCount": 3936
+        }
+      ]
+    },
+    {
+      "name": "Wik underlying leaf 0",
+      "group": "support",
+      "vertexOffset": 2984640,
+      "vertexCount": 6370,
+      "elements": [
+        {
+          "material": "edge",
+          "offset": 3188480,
+          "indexCount": 38208
+        }
+      ]
+    },
+    {
+      "name": "Wik underlying leaf 1",
+      "group": "support",
+      "vertexOffset": 3341312,
+      "vertexCount": 6370,
+      "elements": [
+        {
+          "material": "edge",
+          "offset": 3545152,
+          "indexCount": 38208
+        }
+      ]
+    },
+    {
+      "name": "Wik underlying leaf 2",
+      "group": "support",
+      "vertexOffset": 3697984,
+      "vertexCount": 6370,
+      "elements": [
+        {
+          "material": "edge",
+          "offset": 3901824,
+          "indexCount": 38208
+        }
+      ]
+    },
+    {
+      "name": "Wik underlying leaf 3",
+      "group": "support",
+      "vertexOffset": 4054656,
+      "vertexCount": 6370,
+      "elements": [
+        {
+          "material": "edge",
+          "offset": 4258496,
+          "indexCount": 38208
+        }
+      ]
+    },
+    {
+      "name": "Wik linen backing",
+      "group": "support",
+      "vertexOffset": 4411328,
+      "vertexCount": 600,
+      "elements": [
+        {
+          "material": "cloth",
+          "offset": 4430528,
+          "indexCount": 900
+        }
+      ]
+    },
+    {
+      "name": "Wik complete mirrored postage stamp",
+      "group": "stamp",
+      "vertexOffset": 4434128,
+      "vertexCount": 127800,
+      "elements": [
+        {
+          "material": "brass",
+          "offset": 8523728,
+          "indexCount": 336504
+        },
+        {
+          "material": "navy",
+          "offset": 9869744,
+          "indexCount": 900
+        },
+        {
+          "material": "wood",
+          "offset": 9873344,
+          "indexCount": 130560
+        }
+      ]
+    }
+  ],
+  "textures": {
+    "wood-color.png": "988ffc14c4b677bb2ea92a1a782005b31049fec1525912e5553fc5612866d596",
+    "stamped-color.png": "044602737402901efe8f80f05deefaf3bb463468d5153e2b289b250a438232e7",
+    "paper-color.png": "c5dfb7a5e5d8609d4746e3a39ef5d71101e8b5b8ab09d11bcc198fe6044c2fc1",
+    "paper-blank.png": "c5dfb7a5e5d8609d4746e3a39ef5d71101e8b5b8ab09d11bcc198fe6044c2fc1",
+    "paper-normal.png": "3b7d34980c80033077f800337f7fc90a578fc5052440a6697940f8c3098dd14e",
+    "paper-stamped.png": "044602737402901efe8f80f05deefaf3bb463468d5153e2b289b250a438232e7"
+  },
+  "pageWidth": 0.21,
+  "pageHeight": 0.2823
+}

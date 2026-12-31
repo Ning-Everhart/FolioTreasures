@@ -1,0 +1,416 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="color-scheme" content="light">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file: data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>纸上拾珍 · Folio Treasures</title>
+<style>
+:root{--paper:#f7f3e9;--ink:#182c39;--navy:#203d50;--bronze:#86552f;--gold:#b58e55;--quiet:#65635a;--line:#c7bba5;--song:"Songti SC","STSong","Noto Serif CJK SC","Source Han Serif SC","SimSun",serif;--latin:Baskerville,"Palatino Linotype",Georgia,serif;--ui:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif}
+*{box-sizing:border-box}body,h1,h2,p,figure{margin:0}body{background:radial-gradient(ellipse at 28% 22%,#fffdf6c7,transparent 60%),linear-gradient(104deg,#f1ebdb77,transparent 44%,#eadfca45),var(--paper);color:var(--ink);font:15px/1.6 var(--song);-webkit-font-smoothing:antialiased}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;background:repeating-linear-gradient(2deg,#9f733409 0 1px,transparent 1px 4px),repeating-linear-gradient(88deg,#966e3607 0 1px,transparent 1px 5px)}
+button,a,input{font:inherit;color:inherit}button{background:none;border:none;padding:0;cursor:pointer;touch-action:manipulation}button:focus-visible,a:focus-visible{outline:2px solid #af652b;outline-offset:4px}button:disabled{cursor:default;opacity:.7}svg{display:block;fill:none;stroke:currentColor;stroke-width:1.45;stroke-linecap:round;stroke-linejoin:round}a{text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:4px}button,a{transition:color .2s,background-color .2s,border-color .2s}a:hover{color:var(--bronze)}
+.wrap{width:min(92%,1440px);margin:auto;padding:clamp(18px,3.2vh,38px) 0 22px}
+header,.brand,.facts,.section-line,.nav,.row,.pathbar,footer,.dbar,.dbtns{display:flex;align-items:center}
+header,footer,.row,.dbar{justify-content:space-between;gap:15px}
+header{padding-bottom:clamp(14px,2.1vh,23px);border-bottom:3px double var(--line)}
+.brand{gap:clamp(12px,1.75vw,25px)}.mark{width:clamp(54px,5vw,76px);height:auto;color:var(--navy)}
+h1{font:600 clamp(25px,2.35vw,37px)/1.25 var(--song);letter-spacing:.18em}
+.roman{font:12px/1.25 var(--latin);letter-spacing:.19em;color:var(--bronze);text-transform:uppercase}
+.brand .roman{margin-top:5px}.facts{gap:clamp(12px,2.1vw,30px);color:var(--quiet);font:13px/1.5 var(--ui);letter-spacing:.06em}.facts a{display:flex;align-items:center;gap:7px;color:var(--navy);text-decoration:none}.facts a:hover{color:var(--bronze)}.facts a svg{width:18px;height:18px}.facts span{border-right:1px solid var(--line);padding-right:clamp(12px,2.1vw,30px)}
+.show{display:grid;grid-template-columns:minmax(0,1fr) clamp(326px,31%,442px);align-items:center;gap:clamp(26px,4vw,65px);padding:clamp(21px,3.4vh,42px) 0 clamp(18px,2.5vh,34px)}
+.mount{position:relative;display:grid;place-items:center;width:100%;min-width:0;height:clamp(350px,35vw,565px);max-height:57vh;min-height:310px;background:radial-gradient(ellipse at 46% 40%,#fffcf5,#f0e8d8);box-shadow:0 1px 3px #6c51230e,inset 0 0 0 1px var(--line),inset 0 0 0 5px #fffdf75c,inset 0 0 0 6px #af885737;cursor:zoom-in}
+.plate{width:100%;height:100%;position:absolute;inset:0;object-fit:contain;padding:14px}
+.edge{position:absolute;width:35px;color:var(--gold);height:35px;pointer-events:none}.nw{top:4px;left:4px}.ne{top:4px;right:4px;transform:scaleX(-1)}.sw{bottom:4px;left:4px;transform:scaleY(-1)}.se{bottom:4px;right:4px;transform:rotate(180deg)}
+.lens{position:absolute;right:24px;bottom:24px;width:38px;height:38px;display:grid;place-items:center;border:1px solid #ede3c9;background:#fffaf1eb;box-shadow:0 2px 11px #18121027;border-radius:50%;color:var(--navy);transition:color .2s,background-color .2s}.lens svg{width:19px}.mount:hover .lens{color:#f7edda;background:var(--navy)}
+.info{min-width:0}.edition{display:flex;align-items:center;gap:12px;color:var(--bronze);font:13px var(--song);letter-spacing:.12em;min-width:0}.edition .roman{flex:none;letter-spacing:.16em}.edition i{display:inline-block;width:32px;height:1px;flex:none;background:var(--gold)}
+h2{font:600 clamp(32px,3.1vw,50px)/1.35 var(--song);letter-spacing:.07em;margin:12px 0 10px;text-wrap:balance}
+#summary{font-size:clamp(15px,1.17vw,18px);line-height:1.9;color:#3c4544;letter-spacing:.035em;max-width:30em}
+#details{margin-top:7px;color:var(--quiet);font:13px/1.7 var(--ui)}
+.files{margin-top:clamp(16px,2.9vh,32px);padding-top:14px;border-top:1px solid var(--line)}
+.file+.file{margin-top:14px}.label{display:flex;align-items:center;gap:8px;font:600 15px/1.6 var(--song);letter-spacing:.055em}.label svg{width:18px;height:19px;color:var(--bronze);flex:none}
+.pathbar{margin-top:7px;gap:10px;flex-wrap:wrap}.path{flex:1 1 170px;min-width:0;word-break:break-word;overflow-wrap:anywhere;color:#4a565e;font:12px/1.6 ui-monospace,"SF Mono",Consolas,monospace;user-select:all;-webkit-user-select:all;cursor:text}
+.copy{display:flex;gap:6px;align-items:center;justify-content:center;flex:none;background:var(--navy);color:#fffaf0;border:1px solid var(--navy);border-radius:3px;padding:0 12px;height:35px;font:12px var(--ui);letter-spacing:.05em}.copy svg{width:15px;height:15px}.copy:hover{background:#365a68;border-color:#365a68}
+.usage{font:12px/1.8 var(--ui);color:var(--quiet);margin-top:15px}.usage b{font-weight:500;color:var(--bronze)}
+.section-line{gap:16px;justify-content:space-between}.ornament{height:1px;flex:1;background:var(--line);position:relative}.ornament:before{content:"";position:absolute;top:-2px;left:0;width:5px;height:5px;background:var(--gold);transform:rotate(45deg)}
+.section-line h3{margin:0;font:600 17px var(--song);letter-spacing:.16em}.section-line .roman{font-size:11px;margin-left:10px}
+.nav{gap:13px}.nav span{font:15px var(--latin);letter-spacing:.08em;color:var(--quiet);font-variant-numeric:tabular-nums}.nav button,.dbtns button{display:grid;place-items:center;width:34px;height:34px;border:1px solid var(--line);border-radius:50%}.nav button:hover{border-color:var(--navy);background:#ede7d9}.nav svg,.dbtns svg{width:17px;height:17px}
+#index{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:clamp(10px,1.35vw,23px);margin-top:13px}
+.thumb{display:flex;flex-direction:column;gap:9px;align-items:center;min-width:0;position:relative}
+.thumb img{display:block;width:100%;aspect-ratio:1.55;object-fit:contain;border:1px solid #9d8a6644;padding:3px;background:#eee9dc;transition:border .2s,box-shadow .2s}.thumb span{font:15px/1.5 var(--song);letter-spacing:.045em;text-align:center}.thumb[aria-current=true] span{font-weight:bold}.thumb:hover img{border-color:var(--gold)}
+.thumb[aria-current=true] img{border-color:var(--navy);box-shadow:0 0 0 2px var(--paper),0 0 0 3px var(--navy)}
+.thumb[aria-current=true]:after{content:"";position:absolute;top:-3px;right:8%;width:13px;height:20px;background:var(--navy);clip-path:polygon(0 0,100% 0,100% 100%,50% 74%,0 100%)}
+footer{margin-top:clamp(20px,3vh,44px);border-top:1px solid var(--line);padding-top:15px;font:12px/1.7 var(--ui);color:var(--quiet)}footer p:last-child{color:var(--bronze);font-family:var(--latin);letter-spacing:.1em}
+#viewer{position:fixed;inset:0;background:#111e24f7;color:var(--paper);width:100%;height:100%;height:100dvh;z-index:10;display:flex;flex-direction:column}
+#viewer[hidden],[hidden]{display:none!important}.dbar{padding:14px 3.3vw;flex:none;border-bottom:1px solid #f7f2de25}.dbar strong{font-size:18px;letter-spacing:.08em}.dbtns{gap:11px}.dbtns button{color:var(--paper);border-color:#f7f2de65;touch-action:manipulation}.dbtns button:hover{background:#ffffff18}.dbtns button:disabled{opacity:.32}.dbtns #fit{border:0;border-radius:0;width:44px;font:14px var(--latin)}.dbtns #close{margin-left:10px}
+#stage{flex:1;overflow:hidden;position:relative;touch-action:none;cursor:zoom-in}#big{position:absolute;pointer-events:none;user-select:none;-webkit-user-drag:none}
+#toast{position:fixed;z-index:11;background:var(--navy);color:#fff;padding:10px 18px;bottom:26px;left:50%;transform:translateX(-50%);border-radius:4px;box-shadow:0 5px 20px #10222c24;font:14px/1.65 var(--ui);pointer-events:none;width:max-content;max-width:90vw}
+@media(max-width:1040px){#index{grid-template-columns:repeat(4,minmax(0,1fr));row-gap:19px}.thumb img{max-height:130px}.mount{min-height:305px}.show{grid-template-columns:minmax(0,1fr) minmax(285px,34%)}}
+@media(max-width:790px){.wrap{width:91%}.show{grid-template-columns:1fr;gap:19px}.mount{height:59vw;min-height:230px;max-height:490px}.facts span,footer p:last-child{display:none}.info{padding:0 2px}#summary{max-width:none}h2{margin:6px 0 8px;font-size:30px}.file+.file{margin-top:12px}.files{padding-top:11px;margin-top:14px}.usage{margin-top:10px}.brand .roman{font-size:10px}.facts a{font-size:12px}.section-line .roman{display:none}.nav button{width:39px;height:39px}}
+@media(max-width:510px){.brand{gap:8px}.mark{width:42px}h1{font-size:22px}.brand .roman{font-size:9px;letter-spacing:.16em}.facts a{gap:3px}.facts a svg{display:none}.facts{letter-spacing:0}.thumb span{font-size:13px;letter-spacing:0}#index{row-gap:15px}.mount{min-height:210px}.lens{bottom:13px;right:13px;width:31px;height:31px}.lens svg{width:17px}.plate{padding:9px}.edge{width:23px;height:23px}.dbar{gap:7px;padding:10px 3vw}.dbar strong{font-size:15px;letter-spacing:0}.dbtns{gap:5px}.dbtns button{width:31px;height:31px}.dbtns #close{margin-left:3px}.section-line{gap:12px}#tag{font-size:12px}.pathbar{gap:8px}.copy{padding:0 10px}.path{font-size:11.5px}}
+@media(max-width:365px){#index{grid-template-columns:repeat(2,minmax(0,1fr))}.dbar strong{font-size:13px}.dbtns button{width:28px;height:28px}.dbtns #fit{width:34px}.dbtns{gap:4px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+.views{margin:14px auto 0;display:flex;width:max-content;align-items:center;gap:3px;padding:3px;border:1px solid #baa98388;border-radius:30px;background:#eee7d7aa}
+.views button{color:var(--quiet);border-radius:24px;padding:7px 22px;letter-spacing:.08em;font:13px var(--ui)}
+.views button[aria-pressed=true]{color:var(--paper);background:var(--navy)}
+.views button:hover:not([aria-pressed=true]){color:var(--bronze)}
+body.covers .thumb img{padding:6px;background:#f2e9d9;aspect-ratio:1.33}
+body.covers .plate{padding:23px;filter:drop-shadow(0 4px 4px #3b261a34)}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute;overflow:hidden" aria-hidden="true">
+<defs>
+<symbol id="edge" viewBox="0 0 36 36"><path d="M1 33V11h10V1h22M5 28V15h10V5h13M1 3h5v3H3V1"/><path d="m17 17 6-2-2 5-5 2Zm-1 5-3 3" stroke-width="1"/></symbol>
+<symbol id="back" viewBox="0 0 20 20"><path d="M16 10H4m6-6-6 6 6 6"/></symbol>
+<symbol id="next" viewBox="0 0 20 20"><path d="M4 10h12m-6-6 6 6-6 6"/></symbol>
+<symbol id="file" viewBox="0 0 20 20"><path d="M10 1 18 5.5v9L10 19l-8-4.5v-9ZM2 5.5l8 4.6 8-4.6m-8 4.6V19m-4-11 8-4.6"/></symbol>
+<symbol id="copy" viewBox="0 0 20 20"><rect x="7" y="6.5" width="10.5" height="11.5" rx="1.5"/><path d="M12.5 4V2H2.4v11.5h2"/></symbol>
+</defs>
+</svg>
+<div class="wrap" id="catalogue">
+<header>
+  <div class="brand">
+    <svg aria-hidden="true" class="mark" viewBox="0 0 76 70">
+      <path d="M38 63C31 57 18 54 4 56L3 19q11-1 15 1m41 0q7-2 13-1l1 37c-12-1-27 1-35 7Z"/>
+      <path d="M38 60Q22 49 8 52V15q19-2 30 10 13-11 29-10l1 37Q53 49 38 60Zm0-35v35"/>
+      <path d="M38 57q-7-8-23-10l-2-37 8 1m34 0 7-2-1 37q-15 3-23 11M35 37q-7-10-17-10m17 15q-7-9-16-9m16 14q-6-7-15-8m22-3q5-7 15-9m-15 15q6-8 14-9m-14 14q5-7 13-8" stroke-width="1"/>
+      <g stroke="#9a7037"><path d="M38 3q2 9 12 10-10 1-12 10-1-9-11-10Q37 12 38 3ZM25 4v5m-2-2h4m24-2v4m-2-2h4M52 43l1 20 4-5 5 2-2-19" fill="#f8f4ea"/><path d="M38 9v8M55 45l1 11" stroke-width="1"/></g>
+    </svg>
+    <div><h1>纸上拾珍</h1><div class="roman" lang="en">Folio Treasures</div></div>
+  </div>
+  <div class="facts"><span id="tally"></span><a href="README.md" target="_blank" rel="noopener"><svg aria-hidden="true" viewBox="0 0 20 20"><path d="M4 2h8l4 4v12H4Zm8 0v5h4m-9 3h6m-6 4h5"/></svg>说明与许可</a></div>
+</header>
+<main>
+  <section class="show" id="show" aria-labelledby="title">
+    <figure><button class="mount" id="open" type="button" aria-label="放大预览" aria-haspopup="dialog">
+      <img class="plate" id="preview" alt="" draggable="false">
+      <svg class="edge nw" aria-hidden="true"><use href="#edge"/></svg><svg class="edge ne" aria-hidden="true"><use href="#edge"/></svg>
+      <svg class="edge sw" aria-hidden="true"><use href="#edge"/></svg><svg class="edge se" aria-hidden="true"><use href="#edge"/></svg>
+      <span class="lens"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6M7 10h6m-3-3v6"/></svg></span>
+    </button>
+      <div class="views" role="group" aria-label="选择预览种类">
+        <button id="pages" aria-pressed="true">摊开册页</button>
+        <button id="covers" aria-pressed="false">无字封面</button>
+      </div></figure>
+    <div class="info">
+      <div class="edition"><span id="number" class="roman"></span><i></i><span id="tag"></span></div>
+      <h2 id="title" aria-live="polite"></h2>
+      <p id="summary"></p><p id="details"></p>
+      <div class="files" id="files"></div>
+      <p class="usage">路径从本图册所在的文件夹算起。在 <b>Blender</b> 中打开对应的 <b>.blend</b> 文件。</p>
+    </div>
+  </section>
+  <section aria-labelledby="shelf">
+    <div class="section-line"><h3 id="shelf">分册目录<span class="roman" lang="en">Contents</span></h3>
+      <div class="ornament"></div>
+      <div class="nav"><button type="button" id="prev" aria-label="上一册"><svg aria-hidden="true"><use href="#back"/></svg></button><span id="count"></span><button type="button" id="nextBook" aria-label="下一册"><svg aria-hidden="true"><use href="#next"/></svg></button></div>
+    </div>
+    <nav id="index" aria-label="选择册子"></nav>
+  </section>
+</main>
+<footer><p>点图放大，左右方向键换册，按 Esc 退出大图。</p><p lang="en">BLENDER &nbsp; / &nbsp; SWIFT &nbsp; · &nbsp; iOS</p></footer>
+</div>
+<div id="viewer" role="dialog" aria-modal="true" aria-labelledby="bigtitle" tabindex="-1" hidden>
+  <div class="dbar"><strong id="bigtitle" aria-live="polite"></strong>
+    <div class="dbtns">
+      <button type="button" id="dprev" aria-label="上一册"><svg aria-hidden="true"><use href="#back"/></svg></button>
+      <button type="button" id="dnext" aria-label="下一册"><svg aria-hidden="true"><use href="#next"/></svg></button>
+      <button type="button" id="minus" aria-label="缩小"><svg aria-hidden="true" viewBox="0 0 20 20"><path d="M4 10h12"/></svg></button>
+      <button type="button" id="fit" aria-label="复原大小">100%</button>
+      <button type="button" id="plus" aria-label="放大"><svg aria-hidden="true" viewBox="0 0 20 20"><path d="M4 10h12M10 4v12"/></svg></button>
+      <button type="button" id="close" aria-label="退出大图"><svg aria-hidden="true" viewBox="0 0 20 20"><path d="m5 5 10 10M5 15 15 5"/></svg></button>
+    </div>
+  </div>
+  <div id="stage"><img id="big" alt="" draggable="false"></div>
+</div>
+<div id="toast" role="status" hidden></div>
+<noscript>请在浏览器中启用 JavaScript，或直接打开模型文件夹。</noscript>
+<script>
+const books=[
+  {
+    "title": "字构之庭",
+    "tag": "竹影与山水",
+    "summary": "薄雾里的山脊、窗边的竹影，和一张由四枚角贴固定的字卡。",
+    "details": "沿着墨绿的绳结向下，能找到一扇小小的玉窗。",
+    "preview": "Previews/01.jpg",
+    "cover": "Swift/ReadingFolioAssets/Covers/hanzi.png",
+    "models": [
+      {
+        "label": "册页、卡袋与印章",
+        "path": "Blender/01-Jade-Window.blend"
+      }
+    ]
+  },
+  {
+    "title": "画间盛放",
+    "tag": "鸢尾与铜狮",
+    "summary": "浅粉鸢尾沿着书页攀到四角。掀开花袋，里面藏着一张美术馆门前的狮子小像。",
+    "details": "卡袋和狮纹印章各有一份源文件，预览取自卡袋场景。",
+    "preview": "Previews/02.jpg",
+    "cover": "Swift/ReadingFolioAssets/Covers/aic.png",
+    "models": [
+      {
+        "label": "册页与花袋",
+        "path": "Blender/02-Garden-Cards.blend"
+      },
+      {
+        "label": "册页与狮纹印章",
+        "path": "Blender/02-Garden-Seal.blend"
+      }
+    ]
+  },
+  {
+    "title": "万象宝阁",
+    "tag": "珐琅与双耳瓶",
+    "summary": "深蓝的拱廊里立着一只双耳瓶。向上抽出卡片，拱门两边的金叶仍留在袋面。",
+    "details": "细看吊坠和印章，同一只瓶子有三种大小。",
+    "preview": "Previews/03.jpg",
+    "cover": "Swift/ReadingFolioAssets/Covers/met.png",
+    "models": [
+      {
+        "label": "册页、卡袋与印章",
+        "path": "Blender/03-Blue-Amphora.blend"
+      }
+    ]
+  },
+  {
+    "title": "金光长廊",
+    "tag": "荷兰画室",
+    "summary": "郁金香开在酒红色的皮袋上。画中人微微低头，牛奶沿着陶罐边缘流下。",
+    "details": "展开与合起的模型分放在两个集合里。默认展示摊开的册子。",
+    "preview": "Previews/04.jpg",
+    "cover": "Swift/ReadingFolioAssets/Covers/rijksmuseum.png",
+    "models": [
+      {
+        "label": "摊开册页与合册模型",
+        "path": "Blender/04-Golden-Gallery.blend"
+      }
+    ]
+  },
+  {
+    "title": "一日一宇宙",
+    "tag": "月牙与星云",
+    "summary": "一枚月牙挂在星云卡的末端。这一次，卡袋的开口藏在右侧。",
+    "details": "在 Swift 示例里轻点星云，卡片会横着滑出来。",
+    "preview": "Previews/05.jpg",
+    "cover": "Swift/ReadingFolioAssets/Covers/apod.png",
+    "models": [
+      {
+        "label": "册页、卡袋与印章",
+        "path": "Blender/05-Lunar-Atlas.blend"
+      }
+    ]
+  },
+  {
+    "title": "星海航仪",
+    "tag": "月面与轨道",
+    "summary": "一幅月面、一片旋涡星系。细金线从星图延伸到印章和右页的小行星。",
+    "details": "横向的宽书页为两幅星图留出了并排的位置。",
+    "preview": "Previews/06.jpg",
+    "cover": "Swift/ReadingFolioAssets/Covers/nasa.png",
+    "models": [
+      {
+        "label": "册页、卡袋与印章",
+        "path": "Blender/06-Star-Compass.blend"
+      }
+    ]
+  },
+  {
+    "title": "万语旅函",
+    "tag": "罗盘与邮票",
+    "summary": "风向玫瑰压在红皮袋上，海浪从纸角涌起。小信封和邮票守着一封远方来信。",
+    "details": "内页保留多种文字的字样，封面的小标签可以自行题字。",
+    "preview": "Previews/07.jpg",
+    "cover": "Swift/ReadingFolioAssets/Covers/wiktionary.png",
+    "models": [
+      {
+        "label": "册页、卡袋与印章",
+        "path": "Blender/07-Travel-Letters.blend"
+      }
+    ]
+  },
+  {
+    "title": "词根森林",
+    "tag": "橡叶与年轮",
+    "summary": "橡树从纸边伸出枝叶，墨绿的叶签搭在弧形皮袋上，旁边缀着一颗金色橡实。",
+    "details": "卡片升过两侧袋沿，叶签和橡实才跟着它翻过书脊。",
+    "preview": "Previews/08.jpg",
+    "cover": "Swift/ReadingFolioAssets/Covers/wgd.png",
+    "models": [
+      {
+        "label": "册页、卡袋与印章",
+        "path": "Blender/08-Oak-Roots.blend"
+      }
+    ]
+  }
+];
+const $=id=>document.getElementById(id),pad=n=>String(n).padStart(2,'0');
+const stage=$('stage'),big=$('big'),viewer=$('viewer'),cells=[];
+let showingCover=false;
+const picture=b=>showingCover?b.cover:b.preview;
+let pos=0,timer,mag=1,dx=0,dy=0;
+const clamp=(v,lo,hi)=>Math.min(hi,Math.max(lo,v));
+function notify(t){
+  clearTimeout(timer);
+  $('toast').textContent=t;
+  $('toast').hidden=false;
+  timer=setTimeout(()=>{$('toast').hidden=true},2700)
+}
+function selectPath(el){
+  const s=window.getSelection(),r=document.createRange();
+  r.selectNodeContents(el);
+  s.removeAllRanges();s.addRange(r)
+}
+async function copyPath(el){
+  const text=el.textContent;
+  try{
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      await navigator.clipboard.writeText(text);
+      notify('已复制相对路径');return
+    }
+  }catch(e){}
+  selectPath(el);
+  try{
+    if(document.execCommand('copy')){
+      window.getSelection().removeAllRanges();
+      notify('已复制相对路径');return
+    }
+  }catch(e){}
+  selectPath(el);
+  notify('路径已选中，请用系统的复制命令。')
+}
+function model(m){
+  const view=document.createElement('div');
+  view.className='file';
+  view.innerHTML='<div class="label"><svg aria-hidden="true"><use href="#file"/></svg><span></span></div><div class="pathbar"><code class="path" tabindex="0"></code><button type="button" class="copy"><svg aria-hidden="true"><use href="#copy"/></svg>复制路径</button></div>';
+  const code=view.querySelector('code'),button=view.querySelector('button');
+  view.querySelector('span').textContent=m.label||'Blender 模型';
+  code.textContent=m.path;
+  code.onclick=()=>selectPath(code);
+  code.onfocus=()=>selectPath(code);
+  button.setAttribute('aria-label','复制路径 · '+(m.label||m.path));
+  button.onclick=()=>copyPath(code);
+  return view
+}
+function select(i,move=false){
+  pos=(i+books.length)%books.length;
+  const b=books[pos];
+  $('preview').alt=b.title+(showingCover?' 无字封面':' 模型预览');
+  $('preview').src=picture(b);
+  $('open').setAttribute('aria-label','放大预览 · '+b.title);
+  $('number').textContent='FOLIO '+pad(pos+1);
+  $('tag').textContent=b.tag||'Blender 模型';
+  $('title').textContent=b.title;
+  $('summary').textContent=b.summary||'';
+  $('details').textContent=b.details||'';
+  $('details').hidden=!b.details;
+  $('files').replaceChildren(...(showingCover?[{label:'无字封面 · PNG',path:b.cover}]:b.models).map(model));
+  document.querySelector('.usage').textContent=showingCover?'封面与册名分开存放。可单独使用这张图，也可以在 Swift 示例里更换同名文件。':'在 Blender 中打开上方的 .blend 文件。复制的路径以图册所在文件夹为起点。';
+  $('count').textContent=pad(pos+1)+' / '+pad(books.length);
+  cells.forEach((v,j)=>v.setAttribute('aria-current',String(j===pos)));
+  if(!viewer.hidden)present();
+  else if(move&&$('show').getBoundingClientRect().top<-42)$('show').scrollIntoView({block:'start'})
+}
+function draw(){
+  if(viewer.hidden||!big.naturalWidth)return;
+  const w=stage.clientWidth,h=stage.clientHeight;
+  const k=mag*Math.min((w-20)/big.naturalWidth,(h-20)/big.naturalHeight);
+  const a=big.naturalWidth*k,b=big.naturalHeight*k,l=Math.max(0,(a-w)/2),r=Math.max(0,(b-h)/2);
+  dx=clamp(dx,-l,l);dy=clamp(dy,-r,r);
+  Object.assign(big.style,{width:a+'px',height:b+'px',left:((w-a)/2+dx)+'px',top:((h-b)/2+dy)+'px'});
+  $('fit').textContent=Math.round(100*mag)+'%';
+  $('minus').disabled=mag<=1;$('plus').disabled=mag>=5;
+  stage.style.cursor=mag>1?'grab':'zoom-in'
+}
+function zoom(n,x=0,y=0){
+  n=clamp(n,1,5);const k=n/mag;
+  dx=(dx-x)*k+x;dy=(dy-y)*k+y;mag=n;draw()
+}
+const touches=new Map();let start=null,distance=0;
+function present(){
+  touches.clear();start=null;mag=1;dx=dy=0;
+  $('bigtitle').textContent=books[pos].title;
+  big.alt=books[pos].title;big.src=picture(books[pos]);
+  if(big.complete)draw()
+}
+function closeView(){
+  if(viewer.hidden)return;
+  viewer.hidden=true;document.body.style.overflow='';
+  $('catalogue').removeAttribute('inert');
+  $('open').focus({preventScroll:true})
+}
+$('open').onclick=()=>{
+  viewer.hidden=false;document.body.style.overflow='hidden';
+  $('catalogue').setAttribute('inert','');
+  present();$('close').focus({preventScroll:true})
+};
+big.onload=draw;
+big.onerror=()=>notify('没有找到预览图，请检查图册与图片的相对位置。');
+$('close').onclick=closeView;
+$('prev').onclick=$('dprev').onclick=()=>select(pos-1,true);
+$('nextBook').onclick=$('dnext').onclick=()=>select(pos+1,true);
+$('fit').onclick=()=>zoom(1);
+$('plus').onclick=()=>zoom(mag*1.5);
+$('minus').onclick=()=>zoom(mag/1.5);
+function local(e){const box=stage.getBoundingClientRect();return [e.clientX-box.left-box.width/2,e.clientY-box.top-box.height/2]}
+function gap(){const [a,b]=touches.values();return Math.max(1,Math.hypot(a[0]-b[0],a[1]-b[1]))}
+stage.onpointerdown=e=>{
+  if(e.button!==0)return;
+  stage.setPointerCapture(e.pointerId);
+  start=local(e);touches.set(e.pointerId,start);
+  if(touches.size>1){distance=gap();start=null}
+};
+stage.onpointermove=e=>{
+  const v=touches.get(e.pointerId);if(!v)return;
+  const p=local(e);touches.set(e.pointerId,p);
+  if(touches.size===2){
+    const [a,b]=touches.values(),next=gap();
+    zoom(mag*next/distance,(a[0]+b[0])/2,(a[1]+b[1])/2);distance=next
+  }else if(mag>1){dx+=p[0]-v[0];dy+=p[1]-v[1];draw()}
+};
+stage.onpointercancel=stage.onlostpointercapture=e=>{touches.delete(e.pointerId);start=null};
+stage.onpointerup=e=>{
+  const p=local(e);touches.delete(e.pointerId);
+  if(start&&!touches.size){
+    const x=p[0]-start[0],y=p[1]-start[1];
+    if(Math.hypot(x,y)<5)zoom(mag>1?1:2,...p);
+    else if(mag===1&&Math.abs(x)>65&&Math.abs(x)>Math.abs(y)*1.25)select(pos+(x<0?1:-1))
+  }
+  start=null
+};
+stage.addEventListener('wheel',e=>{
+  if(e.ctrlKey||e.metaKey)return;
+  e.preventDefault();zoom(mag*Math.exp(-e.deltaY*.002),...local(e))
+},{passive:false});
+window.addEventListener('resize',draw);
+document.addEventListener('keydown',e=>{
+  if(e.ctrlKey||e.metaKey||e.altKey)return;
+  const map={ArrowLeft:()=>select(pos-1,true),ArrowRight:()=>select(pos+1,true)};
+  if(!viewer.hidden)Object.assign(map,{Escape:closeView,'0':()=>zoom(1),'=':()=>zoom(mag*1.5),'+':()=>zoom(mag*1.5),'-':()=>zoom(mag/1.5)});
+  if(Object.prototype.hasOwnProperty.call(map,e.key)){e.preventDefault();map[e.key]()}
+});
+$('tally').textContent=books.length+' 册　·　'+books.reduce((n,b)=>n+b.models.length,0)+' 个 Blender 工程　·　Swift 动效';
+books.forEach((b,i)=>{
+  const btn=document.createElement('button'),pic=new Image(),name=document.createElement('span');
+  name.textContent=b.title;pic.alt='';pic.src=b.preview;
+  btn.type='button';btn.className='thumb';btn.append(pic,name);
+  btn.onclick=()=>select(i,true);cells.push(btn);$('index').append(btn)
+});
+function switchView(cover){
+  showingCover=cover;
+  document.body.classList.toggle('covers',cover);
+  $('covers').setAttribute('aria-pressed',String(cover));
+  $('pages').setAttribute('aria-pressed',String(!cover));
+  cells.forEach((btn,i)=>{btn.querySelector('img').src=picture(books[i])});
+  select(pos)
+}
+$('pages').onclick=()=>switchView(false);
+$('covers').onclick=()=>switchView(true);
+select(0)
+</script>
+</body>
+</html>

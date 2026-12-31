@@ -1,0 +1,347 @@
+{
+  "version": 6,
+  "sourceID": "hanzi",
+  "unit": "metre",
+  "stride": 32,
+  "byteCount": 12103784,
+  "sha256": "013f8270e9b816518727a0b7547a9ae94f46902659865d721e79957f756940d7",
+  "sourceSceneSHA256": "4464c46a1631d37f0c053450212fbd41677f7f4f3dd4058fed9c4fde7656feae",
+  "materials": {
+    "edge": {
+      "color": [
+        0.7599999904632568,
+        0.6800000071525574,
+        0.5299999713897705
+      ],
+      "roughness": 0.8799999952316284,
+      "metalness": 0.0
+    },
+    "cloth": {
+      "color": [
+        0.017000000923871994,
+        0.02199999988079071,
+        0.014000000432133675
+      ],
+      "roughness": 0.8700000047683716,
+      "metalness": 0.0
+    },
+    "paperFront": {
+      "color": [
+        0.95,
+        0.91,
+        0.83
+      ],
+      "roughness": 0.86,
+      "metalness": 0,
+      "texture": "paper-blank.png",
+      "normal": "paper-normal.png"
+    },
+    "paperBack": {
+      "color": [
+        0.95,
+        0.91,
+        0.83
+      ],
+      "roughness": 0.86,
+      "metalness": 0,
+      "texture": "paper-blank.png",
+      "normal": "paper-normal.png"
+    },
+    "paperEdge": {
+      "color": [
+        0.7599999904632568,
+        0.6800000071525574,
+        0.5299999713897705
+      ],
+      "roughness": 0.8799999952316284,
+      "metalness": 0.0
+    },
+    "stamp00": {
+      "color": [
+        0.054999999701976776,
+        0.026000000536441803,
+        0.008999999612569809
+      ],
+      "roughness": 0.3700000047683716,
+      "metalness": 0.8399999737739563,
+      "texture": "stamp00-color.png",
+      "normal": "stamp00-normal.png"
+    },
+    "stamp01": {
+      "color": [
+        0.3199999928474426,
+        0.3799999952316284,
+        0.25
+      ],
+      "roughness": 0.28999999165534973,
+      "metalness": 0.0,
+      "texture": "stamp01-color.png",
+      "normal": "stamp01-normal.png"
+    },
+    "stamp02": {
+      "color": [
+        0.30000001192092896,
+        0.1599999964237213,
+        0.054999999701976776
+      ],
+      "roughness": 0.3700000047683716,
+      "metalness": 0.8399999737739563,
+      "texture": "stamp02-color.png",
+      "normal": "stamp02-normal.png"
+    },
+    "stamp03": {
+      "color": [
+        0.30000001192092896,
+        0.1599999964237213,
+        0.054999999701976776
+      ],
+      "roughness": 0.3700000047683716,
+      "metalness": 0.8399999737739563,
+      "texture": "stamp03-color.png",
+      "normal": "stamp03-normal.png"
+    },
+    "stamp04": {
+      "color": [
+        0.054999999701976776,
+        0.026000000536441803,
+        0.008999999612569809
+      ],
+      "roughness": 0.3700000047683716,
+      "metalness": 0.8399999737739563,
+      "texture": "stamp04-color.png",
+      "normal": "stamp04-normal.png"
+    },
+    "stamp05": {
+      "color": [
+        0.30000001192092896,
+        0.1599999964237213,
+        0.054999999701976776
+      ],
+      "roughness": 0.3700000047683716,
+      "metalness": 0.8399999737739563,
+      "texture": "stamp05-color.png",
+      "normal": "stamp05-normal.png"
+    },
+    "stamp06": {
+      "color": [
+        0.30000001192092896,
+        0.1599999964237213,
+        0.054999999701976776
+      ],
+      "roughness": 0.3700000047683716,
+      "metalness": 0.8399999737739563,
+      "texture": "stamp06-color.png",
+      "normal": "stamp06-normal.png"
+    },
+    "stamp07": {
+      "color": [
+        0.054999999701976776,
+        0.026000000536441803,
+        0.008999999612569809
+      ],
+      "roughness": 0.3700000047683716,
+      "metalness": 0.8399999737739563,
+      "texture": "stamp07-color.png",
+      "normal": "stamp07-normal.png"
+    },
+    "stamp08": {
+      "color": [
+        0.30000001192092896,
+        0.1599999964237213,
+        0.054999999701976776
+      ],
+      "roughness": 0.3700000047683716,
+      "metalness": 0.8399999737739563,
+      "texture": "stamp08-color.png",
+      "normal": "stamp08-normal.png"
+    },
+    "stamp09": {
+      "color": [
+        0.30000001192092896,
+        0.1599999964237213,
+        0.054999999701976776
+      ],
+      "roughness": 0.3700000047683716,
+      "metalness": 0.8399999737739563,
+      "texture": "stamp09-color.png",
+      "normal": "stamp09-normal.png"
+    }
+  },
+  "meshes": [
+    {
+      "name": "Hanzi accepted cotton paper",
+      "group": "paper",
+      "vertexOffset": 0,
+      "vertexCount": 53298,
+      "elements": [
+        {
+          "material": "paperFront",
+          "offset": 1705536,
+          "indexCount": 157920
+        },
+        {
+          "material": "paperBack",
+          "offset": 2337216,
+          "indexCount": 157920
+        },
+        {
+          "material": "paperEdge",
+          "offset": 2968896,
+          "indexCount": 3936
+        }
+      ]
+    },
+    {
+      "name": "Hanzi underlying leaf 0",
+      "group": "support",
+      "vertexOffset": 2984640,
+      "vertexCount": 6370,
+      "elements": [
+        {
+          "material": "edge",
+          "offset": 3188480,
+          "indexCount": 38208
+        }
+      ]
+    },
+    {
+      "name": "Hanzi underlying leaf 1",
+      "group": "support",
+      "vertexOffset": 3341312,
+      "vertexCount": 6370,
+      "elements": [
+        {
+          "material": "edge",
+          "offset": 3545152,
+          "indexCount": 38208
+        }
+      ]
+    },
+    {
+      "name": "Hanzi underlying leaf 2",
+      "group": "support",
+      "vertexOffset": 3697984,
+      "vertexCount": 6370,
+      "elements": [
+        {
+          "material": "edge",
+          "offset": 3901824,
+          "indexCount": 38208
+        }
+      ]
+    },
+    {
+      "name": "Hanzi underlying leaf 3",
+      "group": "support",
+      "vertexOffset": 4054656,
+      "vertexCount": 6370,
+      "elements": [
+        {
+          "material": "edge",
+          "offset": 4258496,
+          "indexCount": 38208
+        }
+      ]
+    },
+    {
+      "name": "Hanzi bamboo-green backing",
+      "group": "support",
+      "vertexOffset": 4411328,
+      "vertexCount": 600,
+      "elements": [
+        {
+          "material": "cloth",
+          "offset": 4430528,
+          "indexCount": 900
+        }
+      ]
+    },
+    {
+      "name": "Hanzi complete v56 diagonal handled seal",
+      "group": "stamp",
+      "vertexOffset": 4434128,
+      "vertexCount": 194715,
+      "elements": [
+        {
+          "material": "stamp00",
+          "offset": 10665008,
+          "indexCount": 4236
+        },
+        {
+          "material": "stamp01",
+          "offset": 10681952,
+          "indexCount": 4362
+        },
+        {
+          "material": "stamp02",
+          "offset": 10699400,
+          "indexCount": 151032
+        },
+        {
+          "material": "stamp03",
+          "offset": 11303528,
+          "indexCount": 16896
+        },
+        {
+          "material": "stamp04",
+          "offset": 11371112,
+          "indexCount": 3156
+        },
+        {
+          "material": "stamp05",
+          "offset": 11383736,
+          "indexCount": 12672
+        },
+        {
+          "material": "stamp06",
+          "offset": 11434424,
+          "indexCount": 5952
+        },
+        {
+          "material": "stamp07",
+          "offset": 11458232,
+          "indexCount": 3444
+        },
+        {
+          "material": "stamp08",
+          "offset": 11472008,
+          "indexCount": 6912
+        },
+        {
+          "material": "stamp09",
+          "offset": 11499656,
+          "indexCount": 151032
+        }
+      ]
+    }
+  ],
+  "textures": {
+    "stamp05-normal.png": "372432671ddc7af5901bfb18c51dffa916afbcebb35dbefea39d86c688f85cf2",
+    "stamp01-color.png": "666a0a7423538d019d4457c4afa49544260c182de8387afe23886d36f90aa52e",
+    "stamp08-normal.png": "ae82ba67d4715af9dde00db478968ba300c817499270da99676d5d6973c3d0e5",
+    "emblem-mask-color.png": "37237a8c608af420ad941c22dbf4c1c5b754c7cd410008ab235eaa95c240a939",
+    "stamp07-color.png": "3898f74acdd616c1cc350cbec293f4db4b1eae21f7cb2724063a1967d72f1b72",
+    "stamp00-normal.png": "3ade95b0ae2aa6ef4dd4dc81b9c936f301a0cd1bc633b087a826d2666d85754c",
+    "stamp07-normal.png": "c26792f592125d7131226eef551d2c84393c764f81529fb5443e50430dbe3760",
+    "stamp00-color.png": "6a9140e6a6b912f8d0469c72a6183f5c1604cda31c51fb6d36f6d3e2170acdae",
+    "stamp02-normal.png": "766a7bb9724feb6e6629fac897f8dcdf2efd24e1b900bc76d12d9e65248fd6e3",
+    "paper-color.png": "81dec99dac7599166e34095d61ed8f2434790c93a92598beb712002b340a43fb",
+    "stamp06-color.png": "e09914cf7ef77642cd658064afa4b1e4b53c3d6863d9e688f12cb7f9962a2e8e",
+    "stamp03-color.png": "1e04762644aa89c7989c1d441cec7159b5f40c3c3e02a459aecf9a3978753286",
+    "stamp01-normal.png": "084e35da13cb4700a563b7707df656d818042d87fcb0d5d6cfd3368cbe079789",
+    "paper-blank.png": "81dec99dac7599166e34095d61ed8f2434790c93a92598beb712002b340a43fb",
+    "stamp08-color.png": "72bc844955b7aae109e933ea543515f41fc7d0177aecd45acf93303519e4ae43",
+    "stamp04-normal.png": "06809cb8bcdb0b89fae0288d6e4c268cddb7ecb1ec8d5b7c1d378edf9a3df535",
+    "stamp05-color.png": "709f02de7404877a0b244aacbca1ffdb62871e650a20d792abf2a32043cce22f",
+    "stamp09-normal.png": "8541e7d3a367c55ad8da3e5b1ad84e3cbeae4a5ef81c2be84f220e912e9365eb",
+    "stamp03-normal.png": "8145310972e88fdcb0532683e5e7d62f535a4d39cce23d73251bb91c84407ce0",
+    "paper-normal.png": "3b7d34980c80033077f800337f7fc90a578fc5052440a6697940f8c3098dd14e",
+    "stamp02-color.png": "2a955d51235c579b904e89a430227eabc2dd9d957a26c75b3c9c129f52e8b7a1",
+    "stamp09-color.png": "82bb63fd70e6dc27f6fc98f313add2c21675bcd4dcc60d20f04f1d1f9bcb64ed",
+    "stamp06-normal.png": "1f11ec762f8af8dea6c0af3f535642aa9cdd837b79baebf560f4104990f5a9c4",
+    "paper-stamped.png": "9c917d2f42ce4c1698c8c1747a28e2089221efa5286cde6150605809f79c09f4",
+    "stamp04-color.png": "739f0a97825ab2637374122e363d5ad6f9c7877738864ba30d3e27f68d1b42c4"
+  },
+  "pageWidth": 0.21,
+  "pageHeight": 0.2823
+}
